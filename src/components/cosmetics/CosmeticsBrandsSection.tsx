@@ -43,15 +43,15 @@ export default function CosmeticsBrandsSection() {
   }, []);
 
   return (
-    <div className="grid grid-cols-2 sm:grid-cols-3 gap-5 sm:gap-6 items-stretch">
+    <div className="grid grid-cols-2 sm:grid-cols-3 gap-3.5 sm:gap-6 items-stretch">
       {brands.map((brand, i) => (
         <MotionReveal key={brand.name || i} delay={i * 70} direction="up" className="h-full">
-          <div className="group relative flex flex-col items-center justify-between h-full min-h-[230px] sm:min-h-[245px] lg:min-h-[255px] rounded-[20px] bg-white pt-8 sm:pt-9 lg:pt-10 pb-7 sm:pb-8 px-5 sm:px-6 text-center border border-[rgba(184,147,74,0.30)] hover:border-[rgba(184,147,74,0.70)] shadow-[0_1px_2px_rgba(15,42,74,0.04),0_12px_28px_-8px_rgba(15,42,74,0.12)] hover:shadow-[0_4px_8px_rgba(15,42,74,0.06),0_20px_40px_-8px_rgba(15,42,74,0.20)] hover:-translate-y-1.5 transition-all duration-300 ease-out cursor-default overflow-hidden">
+          <div className="group relative flex flex-col items-center justify-between h-full min-h-0 lg:min-h-[255px] rounded-[20px] bg-white pt-6 sm:pt-7 lg:pt-10 pb-5 sm:pb-6 lg:pb-8 px-4 sm:px-6 text-center border border-[rgba(184,147,74,0.30)] hover:border-[rgba(184,147,74,0.70)] shadow-[0_1px_2px_rgba(15,42,74,0.04),0_12px_28px_-8px_rgba(15,42,74,0.12)] hover:shadow-[0_4px_8px_rgba(15,42,74,0.06),0_20px_40px_-8px_rgba(15,42,74,0.20)] hover:-translate-y-1.5 transition-all duration-300 ease-out cursor-default overflow-hidden">
             {/* Thin gold top accent border */}
             <div className="absolute top-0 left-0 w-10 group-hover:w-full h-[3px] bg-[#B8934A] rounded-full transition-all duration-300 ease-out z-20" />
 
-            {/* Fixed-size logo container (88-96px desktop, 74-80px mobile/tablet, up to 70-75% card width) */}
-            <div className="relative z-10 h-[76px] sm:h-[84px] lg:h-[96px] w-[78%] max-w-[275px] flex items-center justify-center">
+            {/* Fixed-size logo container */}
+            <div className="relative z-10 h-[64px] sm:h-[84px] lg:h-[96px] w-[78%] max-w-[275px] flex items-center justify-center">
               {brand.logo ? (
                 <div
                   className={`relative w-full h-full flex items-center justify-center transition-transform duration-300 group-hover:scale-105 ${

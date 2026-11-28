@@ -71,8 +71,8 @@ export default function LameQuoteCtaSection() {
   const quoteText = data.extra_data?.quote || data.heading || "True beauty is synonymous with health.";
 
   return (
-    <section className="relative overflow-hidden bg-[#FBF7F0] py-24 sm:py-28 text-center border-t border-[#B8934A]/20">
-      <div className="relative z-10 mx-auto max-w-7xl w-full px-6 sm:px-8 lg:px-12">
+    <section className="relative overflow-hidden bg-[#FBF7F0] py-8 sm:py-10 lg:py-28 text-center border-t border-[#B8934A]/20">
+      <div className="relative z-10 mx-auto max-w-7xl w-full px-4 sm:px-8 lg:px-12">
         <div className="mx-auto max-w-3xl space-y-6">
           <MotionReveal direction="up">
             {data.eyebrow_label && (

@@ -62,8 +62,8 @@ export default function InvestCtaBannerSection() {
 
   return (
     <>
-      <section className="relative bg-[#F1E2CC] py-20 sm:py-24 text-center overflow-hidden border-t border-[#0F2A4A]/10">
-        <div className="relative z-10 mx-auto max-w-7xl w-full px-6 sm:px-8 lg:px-12">
+      <section className="relative bg-[#F1E2CC] py-8 sm:py-10 lg:py-24 text-center overflow-hidden border-t border-[#0F2A4A]/10">
+        <div className="relative z-10 mx-auto max-w-7xl w-full px-4 sm:px-8 lg:px-12">
           <div className="mx-auto max-w-3xl space-y-6">
             <MotionReveal direction="up">
               {data.eyebrow_label && (

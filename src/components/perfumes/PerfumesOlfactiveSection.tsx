@@ -44,9 +44,9 @@ export default function PerfumesOlfactiveSection() {
   return (
     <section
       id="olfactive"
-      className="relative w-full bg-[#180E07] text-[#FAF4EB] py-14 sm:py-18 px-6 sm:px-10 lg:px-16 border-y border-[#C69A4C]/35 overflow-hidden"
+      className="relative w-full bg-[#180E07] text-[#FAF4EB] py-8 sm:py-10 lg:py-18 px-4 sm:px-10 lg:px-16 border-y border-[#C69A4C]/35 overflow-hidden"
     >
-      <div className="max-w-6xl mx-auto w-full relative z-10 space-y-12">
+      <div className="max-w-6xl mx-auto w-full relative z-10 space-y-6 sm:space-y-8 lg:space-y-12">
         {/* Header */}
         <div className="text-center max-w-2xl mx-auto space-y-2">
           <p className="text-xs sm:text-sm tracking-[0.28em] text-[#E5BA62] font-semibold uppercase">

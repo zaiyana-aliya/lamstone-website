@@ -91,10 +91,10 @@ export default function CosmeticsCategoriesSection() {
 
   return (
     <>
-      <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-5 sm:gap-6 lg:gap-8 items-stretch">
         {categories.map((category, idx) => (
           <MotionReveal key={idx} delay={idx * 130} direction="up" className="h-full flex flex-col">
-            <div className="group relative overflow-hidden flex flex-col justify-between rounded-[24px] bg-white p-7 sm:p-8 border border-[rgba(184,147,74,0.30)] hover:border-[rgba(184,147,74,0.70)] shadow-[0_1px_2px_rgba(15,42,74,0.05),0_12px_32px_-12px_rgba(15,42,74,0.18)] hover:shadow-[0_4px_8px_rgba(15,42,74,0.06),0_20px_40px_-12px_rgba(15,42,74,0.22)] hover:-translate-y-1.5 transition-all duration-300 ease-out h-full w-full">
+            <div className="group relative overflow-hidden flex flex-col justify-between rounded-[24px] bg-white p-5 sm:p-6 lg:p-8 border border-[rgba(184,147,74,0.30)] hover:border-[rgba(184,147,74,0.70)] shadow-[0_1px_2px_rgba(15,42,74,0.05),0_12px_32px_-12px_rgba(15,42,74,0.18)] hover:shadow-[0_4px_8px_rgba(15,42,74,0.06),0_20px_40px_-12px_rgba(15,42,74,0.22)] hover:-translate-y-1.5 transition-all duration-300 ease-out h-full w-full">
               {/* Thin gold top accent border */}
               <div className="absolute top-0 left-0 w-12 group-hover:w-full h-[3px] bg-[#B8934A] rounded-full transition-all duration-300 ease-out z-10" />
 

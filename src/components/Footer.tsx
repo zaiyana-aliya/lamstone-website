@@ -170,9 +170,9 @@ export default function Footer() {
         </svg>
       </div>
 
-      <div className="relative z-20 mx-auto max-w-7xl w-full px-6 sm:px-8 lg:px-12 py-10 sm:py-12 lg:py-14">
+      <div className="relative z-20 mx-auto max-w-7xl w-full px-4 sm:px-8 lg:px-12 py-8 sm:py-9 lg:py-14">
         {/* Main 4-Column Grid */}
-        <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
+        <div className="grid grid-cols-1 gap-7 sm:gap-8 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
           {/* Column 1: Brand Logo & Tagline */}
           <div className="flex flex-col space-y-5">
             <Link
@@ -356,9 +356,9 @@ export default function Footer() {
         </div>
 
         {/* Section Divider & Legal Footer */}
-        <div className="mt-10 sm:mt-12 border-t border-white/10 pt-6 sm:pt-7 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/60">
+        <div className="mt-8 sm:mt-10 lg:mt-12 border-t border-white/10 pt-6 sm:pt-7 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/60 text-center sm:text-left">
           <p>{footer.copyright_text}</p>
-          <div className="flex gap-6 pr-12 sm:pr-24 lg:pr-32">
+          <div className="flex flex-wrap items-center justify-center sm:justify-start gap-x-4 sm:gap-x-6 gap-y-2 pr-0 sm:pr-24 lg:pr-32">
             <a href="#privacy" className="hover:text-white transition-colors">
               Privacy Policy
             </a>

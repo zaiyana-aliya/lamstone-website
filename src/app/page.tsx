@@ -15,12 +15,12 @@ export default function HomePage() {
   return (
     <div data-theme="home" className="flex flex-col w-full bg-[var(--bg)] text-[var(--body)]">
       {/* Combined Hero + Navy Stat Band Viewport Flex Container */}
-      <div className="flex flex-col min-h-[calc(100vh-90px)]">
+      <div className="flex flex-col lg:min-h-[calc(100vh-90px)]">
         {/* 1. Premium Refined Hero */}
         <HeroSection />
 
         {/* 2. Category Strip / Core Divisions Stat Card Row — Full-Width Editorial Dark Navy Band */}
-        <section className="relative overflow-hidden bg-[image:var(--dark-gradient)] flex-1 flex items-center min-h-[220px] sm:min-h-[240px] py-8 sm:py-10 lg:py-12 border-b border-white/10 text-white">
+        <section className="relative overflow-hidden bg-[image:var(--dark-gradient)] flex-1 flex items-center min-h-0 lg:min-h-[240px] py-8 sm:py-10 lg:py-12 border-b border-white/10 text-white">
           {/* Subtle background texture: storefront photography at 18% opacity blended into the navy */}
           <div className="pointer-events-none absolute inset-0 z-0 overflow-hidden select-none">
             <Image
@@ -48,15 +48,15 @@ export default function HomePage() {
             </svg>
           </div>
 
-          <div className="mx-auto max-w-7xl w-full px-6 sm:px-8 lg:px-12 relative z-20">
+          <div className="mx-auto max-w-7xl w-full px-4 sm:px-8 lg:px-12 relative z-20">
             <HomeDivisionCards />
           </div>
         </section>
       </div>
 
       {/* 3. Section: Our Core Divisions */}
-      <section id="divisions" className="relative bg-transparent pt-6 sm:pt-10 lg:pt-12 pb-16 sm:pb-20 lg:pb-24 scroll-mt-20">
-        <div className="mx-auto max-w-7xl w-full px-6 sm:px-8 lg:px-12 space-y-12 sm:space-y-16">
+      <section id="divisions" className="relative bg-transparent py-10 sm:py-12 lg:pt-12 lg:pb-24 scroll-mt-20">
+        <div className="mx-auto max-w-7xl w-full px-4 sm:px-8 lg:px-12 space-y-6 sm:space-y-10 lg:space-y-16">
           <MotionReveal direction="up">
             <div className="max-w-2xl space-y-3 sm:space-y-4">
               <div className="flex items-center gap-2.5">

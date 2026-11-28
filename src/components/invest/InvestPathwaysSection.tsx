@@ -88,7 +88,7 @@ export default function InvestPathwaysSection() {
 
   return (
     <>
-      <section className="relative overflow-hidden bg-[#0F2A4A] py-20 sm:py-28 lg:py-32 min-h-[580px] lg:min-h-[640px] xl:min-h-[680px] flex items-center border-t border-[#0F2A4A]/20 border-b border-[#0F2A4A]/20">
+      <section className="relative overflow-hidden bg-[#0F2A4A] py-8 sm:py-10 lg:py-32 min-h-0 lg:min-h-[640px] xl:min-h-[680px] flex items-center border-t border-[#0F2A4A]/20 border-b border-[#0F2A4A]/20">
         {/* Desktop Full-Bleed Photo Blend spanning right window edge with seamless left mask */}
         <div
           className="hidden lg:block absolute inset-y-0 right-0 w-[48%] xl:w-[47%] 2xl:w-[48%] pointer-events-none select-none z-0"
@@ -115,8 +115,8 @@ export default function InvestPathwaysSection() {
           </div>
         </div>
 
-        <div className="relative z-10 mx-auto max-w-7xl w-full px-6 sm:px-8 lg:px-12">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
+        <div className="relative z-10 mx-auto max-w-7xl w-full px-4 sm:px-8 lg:px-12">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 lg:gap-14 items-center">
             {/* Left Column: Narrative Copy & Bullets */}
             <div className="lg:col-span-7 xl:col-span-6 space-y-6">
               <MotionReveal delay={100} direction="right">
@@ -160,7 +160,7 @@ export default function InvestPathwaysSection() {
             </div>
 
             {/* Mobile/Tablet Fallback Photo (hidden on lg, with fade on bottom edge) */}
-            <div className="block lg:hidden w-full pt-4 sm:pt-6">
+            <div className="block lg:hidden w-full pt-2 sm:pt-4">
               <div
                 className="relative w-full aspect-[16/10] sm:aspect-[16/9] overflow-hidden rounded-2xl shadow-xl"
               >

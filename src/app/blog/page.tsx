@@ -34,8 +34,8 @@ export default async function BlogPage() {
       <BlogHeroSection />
 
       {/* 2. Solid Red Editorial Band (Solid Red #B31942, matching About's "Vision & Mission") */}
-      <section className="relative w-full bg-[#B31942] py-20 sm:py-24 lg:py-28 border-y border-[#0F2A4A]/10 text-center select-none">
-        <div className="relative z-10 mx-auto max-w-5xl w-full px-6 sm:px-8 lg:px-12 space-y-4 sm:space-y-5">
+      <section className="relative w-full bg-[#B31942] py-7 sm:py-8 lg:py-28 border-y border-[#0F2A4A]/10 text-center select-none">
+        <div className="relative z-10 mx-auto max-w-5xl w-full px-4 sm:px-8 lg:px-12 space-y-4 sm:space-y-5">
           <MotionReveal direction="up">
             <div className="space-y-4 sm:space-y-5">
               <div className="flex items-center justify-center gap-2.5 sm:gap-3">
@@ -64,8 +64,8 @@ export default async function BlogPage() {
 
       {/* 3. Published Articles Grid vs. Clean Coming Soon State (Light Blue Tint #EAEFF5 matching About's "Our Story") */}
       {posts.length > 0 ? (
-        <section id="articles" className="py-20 sm:py-28 bg-[#EAEFF5] border-b border-[#0F2A4A]/10 scroll-mt-24">
-          <div className="mx-auto max-w-7xl w-full px-6 sm:px-8 lg:px-12 space-y-12">
+        <section id="articles" className="py-7 sm:py-8 lg:py-28 bg-[#EAEFF5] border-b border-[#0F2A4A]/10 scroll-mt-24">
+          <div className="mx-auto max-w-7xl w-full px-4 sm:px-8 lg:px-12 space-y-6 sm:space-y-10 lg:space-y-12">
             <MotionReveal direction="up">
               <div className="space-y-3">
                 <div className="flex items-center gap-2.5">
@@ -138,10 +138,10 @@ export default async function BlogPage() {
         </section>
       ) : (
         /* Clean Coming Soon State (Light Blue Tint #EAEFF5 matching About's "Our Story") */
-        <section id="articles" className="bg-[#EAEFF5] py-20 sm:py-28 border-b border-[#0F2A4A]/10 scroll-mt-24">
-          <div className="mx-auto max-w-4xl w-full px-6 sm:px-8 lg:px-12">
+        <section id="articles" className="bg-[#EAEFF5] py-7 sm:py-8 lg:py-28 border-b border-[#0F2A4A]/10 scroll-mt-24">
+          <div className="mx-auto max-w-4xl w-full px-4 sm:px-8 lg:px-12">
             <MotionReveal delay={100} direction="up">
-              <div className="relative overflow-hidden rounded-3xl border border-[#0F2A4A]/10 bg-white p-8 sm:p-12 lg:p-16 shadow-[0_12px_36px_-6px_rgba(15,42,74,0.08)] text-center">
+              <div className="relative overflow-hidden rounded-3xl border border-[#0F2A4A]/10 bg-white p-5 sm:p-6 lg:p-16 shadow-[0_12px_36px_-6px_rgba(15,42,74,0.08)] text-center">
                 {/* Thin Gold Top Border */}
                 <div className="absolute top-0 inset-x-0 h-[3px] bg-[#B8934A]" />
 

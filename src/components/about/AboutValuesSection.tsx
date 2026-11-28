@@ -87,11 +87,11 @@ export default function AboutValuesSection() {
   }, []);
 
   return (
-    <section className="relative overflow-hidden py-28 sm:py-32 lg:py-36 bg-[#FFFDF9] border-t border-[#0F2A4A]/10">
+    <section className="relative overflow-hidden py-8 sm:py-10 lg:py-36 bg-[#FFFDF9] border-t border-[#0F2A4A]/10">
       {/* Refined Honeycomb Lattice Pattern: ~8-9% blue lines, ~14% gold accents on left & right */}
       <HexNetworkOverlay opacity={0.14} />
 
-      <div className="relative z-10 mx-auto max-w-6xl w-full px-6 sm:px-8 lg:px-12 space-y-14 sm:space-y-18">
+      <div className="relative z-10 mx-auto max-w-6xl w-full px-4 sm:px-8 lg:px-12 space-y-6 sm:space-y-10 lg:space-y-18">
         {/* Centered Heading Block */}
         <MotionReveal direction="up">
           <div className="text-center max-w-3xl mx-auto space-y-3.5">
@@ -119,7 +119,7 @@ export default function AboutValuesSection() {
         </MotionReveal>
 
         {/* Dynamic Values Cards Grid: 4 equal cards in subtle gradient with gold hairline border & layered shadows */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-7 lg:gap-8 items-stretch pt-2">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 lg:gap-8 items-stretch pt-1 sm:pt-2">
           {values.map((val, idx) => {
             const ValIcon = ICON_MAP[val.icon] || ShieldCheck;
 
@@ -131,7 +131,7 @@ export default function AboutValuesSection() {
                 direction="up"
                 className="h-full flex flex-col"
               >
-                <div className="group relative overflow-hidden rounded-[24px] border border-[rgba(184,147,74,0.30)] hover:border-[rgba(184,147,74,0.65)] bg-gradient-to-b from-[#FFFFFF] to-[#FBF6EC] p-8 sm:p-9 shadow-[inset_0_1px_0_rgba(255,255,255,0.9),0_1px_2px_rgba(15,42,74,0.05),0_20px_44px_rgba(15,42,74,0.10)] hover:shadow-[inset_0_1px_0_rgba(255,255,255,0.9),0_4px_8px_rgba(15,42,74,0.06),0_26px_54px_rgba(15,42,74,0.15)] hover:-translate-y-1.5 transition-all duration-300 ease-out w-full h-full flex flex-col justify-start">
+                <div className="group relative overflow-hidden rounded-[24px] border border-[rgba(184,147,74,0.30)] hover:border-[rgba(184,147,74,0.65)] bg-gradient-to-b from-[#FFFFFF] to-[#FBF6EC] p-5 sm:p-6 lg:p-9 shadow-[inset_0_1px_0_rgba(255,255,255,0.9),0_1px_2px_rgba(15,42,74,0.05),0_20px_44px_rgba(15,42,74,0.10)] hover:shadow-[inset_0_1px_0_rgba(255,255,255,0.9),0_4px_8px_rgba(15,42,74,0.06),0_26px_54px_rgba(15,42,74,0.15)] hover:-translate-y-1.5 transition-all duration-300 ease-out w-full h-full flex flex-col justify-start">
                   {/* Top accent: 3px gold bar, 96px wide with rounded ends, expanding to full width on hover */}
                   <div className="absolute top-0 left-0 w-24 group-hover:w-full h-[3px] bg-[#B8934A] rounded-full transition-all duration-300 ease-out z-20" />
 
@@ -146,9 +146,9 @@ export default function AboutValuesSection() {
                       <ValIcon className="h-7 w-7 text-[#D9B96C] group-hover:text-white stroke-[1.75] transition-colors duration-300" />
                     </div>
 
-                    {/* Title area: navy serif at ~1.4rem with tight letter-spacing (-0.005em), reserved 2 lines of height */}
-                    <div className="mt-6 sm:mt-7 space-y-3">
-                      <h3 className="font-serif text-[1.4rem] font-bold text-[#0F2A4A] tracking-[-0.005em] leading-[1.25] h-[3.5rem] sm:h-[3.6rem] flex items-start">
+                    {/* Title area: navy serif at ~1.4rem with tight letter-spacing (-0.005em), reserved 2 lines of height on desktop */}
+                    <div className="mt-4 sm:mt-6 lg:mt-7 space-y-2.5 sm:space-y-3">
+                      <h3 className="font-serif text-[1.25rem] sm:text-[1.4rem] font-bold text-[#0F2A4A] tracking-[-0.005em] leading-[1.25] h-auto lg:h-[3.6rem] flex items-start">
                         {val.title}
                       </h3>
                       {/* Hairline with small 6px gold diamond in the middle */}

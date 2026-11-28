@@ -104,8 +104,8 @@ export default function InvestWhySection() {
   const cards = data.extra_data?.cards || DEFAULT_CARDS;
 
   return (
-    <section id="why-invest" className="bg-[#B31942] py-24 sm:py-32 border-t border-[#0F2A4A]/10 border-b border-[#0F2A4A]/10 scroll-mt-24">
-      <div className="mx-auto max-w-7xl w-full px-6 sm:px-8 lg:px-12 space-y-16">
+    <section id="why-invest" className="bg-[#B31942] py-8 sm:py-10 lg:py-32 border-t border-[#0F2A4A]/10 border-b border-[#0F2A4A]/10 scroll-mt-24">
+      <div className="mx-auto max-w-7xl w-full px-4 sm:px-8 lg:px-12 space-y-6 sm:space-y-10 lg:space-y-16">
         <MotionReveal direction="up">
           <div className="text-center max-w-2xl mx-auto space-y-4">
             {data.eyebrow_label && (
@@ -131,13 +131,13 @@ export default function InvestWhySection() {
           </div>
         </MotionReveal>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6 lg:gap-8 items-stretch">
           {cards.map((card, i) => {
             const IconComponent = (card.icon && ICON_MAP[card.icon]) || TrendingUp;
 
             return (
               <MotionReveal key={i} delay={i * 140} direction="up" className="h-full flex flex-col">
-                <div className="group relative overflow-hidden flex flex-col justify-between rounded-2xl border border-[#B8934A]/30 border-t-2 border-t-[#B8934A] bg-white p-8 sm:p-10 shadow-[0_4px_20px_-4px_rgba(15,42,74,0.12),0_2px_6px_-2px_rgba(15,42,74,0.06)] hover:shadow-[0_16px_36px_-8px_rgba(15,42,74,0.20)] hover:border-[#B8934A]/60 hover:-translate-y-1.5 transition-all duration-300 h-full w-full">
+                <div className="group relative overflow-hidden flex flex-col justify-between rounded-2xl border border-[#B8934A]/30 border-t-2 border-t-[#B8934A] bg-white p-5 sm:p-6 lg:p-10 shadow-[0_4px_20px_-4px_rgba(15,42,74,0.12),0_2px_6px_-2px_rgba(15,42,74,0.06)] hover:shadow-[0_16px_36px_-8px_rgba(15,42,74,0.20)] hover:border-[#B8934A]/60 hover:-translate-y-1.5 transition-all duration-300 h-full w-full">
                   <div className="space-y-5 flex-1 flex flex-col">
                     {/* Navy icon badge with gold icon */}
                     <div className="relative flex h-12 w-12 items-center justify-center rounded-xl bg-[#0F2A4A] text-[#B8934A] border border-[#B8934A]/30 shadow-xs ring-2 ring-[#B8934A]/20 group-hover:scale-105 transition-all duration-300 shrink-0">

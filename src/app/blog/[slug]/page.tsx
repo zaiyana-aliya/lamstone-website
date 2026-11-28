@@ -81,10 +81,10 @@ export default async function BlogPostPage({ params }: PageProps) {
   const contentHtml = post.content ? renderTiptapContent(post.content) : "";
 
   return (
-    <article data-theme="blogs" className="min-h-screen bg-[var(--bg)] text-[var(--body)]">
+    <article data-theme="blogs" className="min-h-0 lg:min-h-screen bg-[var(--bg)] text-[var(--body)]">
       {/* Header Container */}
-      <div className="bg-[var(--surface)] border-b border-[var(--border)] pt-16 pb-12 sm:pt-20 sm:pb-16">
-        <div className="mx-auto max-w-4xl px-6 sm:px-8">
+      <div className="bg-[var(--surface)] border-b border-[var(--border)] pt-10 pb-8 sm:pt-14 sm:pb-12 lg:pt-20 lg:pb-16">
+        <div className="mx-auto max-w-4xl px-4 sm:px-8">
           <Link
             href="/blog"
             className="inline-flex items-center gap-2 text-xs font-semibold text-[var(--heading)] hover:text-[var(--accent-text)] mb-8 transition-colors"
@@ -132,7 +132,7 @@ export default async function BlogPostPage({ params }: PageProps) {
 
       {/* Hero Cover Image */}
       {post.cover_image_url && (
-        <div className="mx-auto max-w-4xl px-6 sm:px-8 -mt-6">
+        <div className="mx-auto max-w-4xl px-4 sm:px-8 -mt-4 sm:-mt-6">
           <div className="relative aspect-16/9 rounded-3xl overflow-hidden shadow-xl border border-[var(--border)] bg-[var(--surface)]">
             <Image
               src={post.cover_image_url}
@@ -146,14 +146,14 @@ export default async function BlogPostPage({ params }: PageProps) {
       )}
 
       {/* Main Article Body */}
-      <div className="mx-auto max-w-3xl px-6 sm:px-8 py-16 sm:py-20">
+      <div className="mx-auto max-w-3xl px-4 sm:px-8 py-10 sm:py-14 lg:py-20">
         <div
           className="prose prose-neutral max-w-none text-[var(--body)]"
           dangerouslySetInnerHTML={{ __html: contentHtml }}
         />
 
         {/* Back Link */}
-        <div className="mt-16 pt-8 border-t border-[var(--border)]">
+        <div className="mt-10 pt-6 lg:mt-16 lg:pt-8 border-t border-[var(--border)]">
           <Link
             href="/blog"
             className="inline-flex items-center gap-2 text-sm font-semibold text-[var(--accent-text)] hover:underline"

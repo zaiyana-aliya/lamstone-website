@@ -149,7 +149,7 @@ export default function CosmeticsHeroSection() {
     "Lamstone Cosmetic Division is dedicated to bringing premium skincare, beauty, and personal care solutions to consumers through a robust and expanding distribution network.";
 
   return (
-    <section className="relative w-full overflow-hidden bg-[#F1E2CC] min-h-[560px] lg:h-[calc(100vh-76px)] lg:min-h-[600px] lg:max-h-[840px] 2xl:max-h-[900px] flex items-center">
+    <section className="relative w-full overflow-hidden bg-[#F1E2CC] min-h-0 lg:h-[calc(100vh-76px)] lg:min-h-[600px] lg:max-h-[840px] 2xl:max-h-[900px] flex items-center">
       {/* 1. Background Photo with left-edge blend mask fading into Sand (#F1E2CC) */}
       <div
         className="absolute inset-y-0 right-0 w-full lg:w-[64%] xl:w-[62%] 2xl:w-[60%] z-0 select-none overflow-hidden"
@@ -180,7 +180,7 @@ export default function CosmeticsHeroSection() {
       />
 
       {/* Foreground Content Container */}
-      <div className="relative z-10 w-full pl-6 sm:pl-8 lg:pl-10 xl:pl-14 pr-6 sm:pr-8 lg:pr-12 py-10 sm:py-14 lg:py-0 h-full flex flex-col justify-center">
+      <div className="relative z-10 w-full px-4 sm:px-8 lg:pl-10 lg:pr-12 xl:pl-14 py-8 sm:py-10 lg:py-0 h-full flex flex-col justify-center">
         <div className="max-w-md sm:max-w-2xl lg:max-w-[580px] xl:max-w-[650px] 2xl:max-w-[690px] space-y-4 sm:space-y-4.5 lg:space-y-3.5 xl:space-y-4 my-auto">
           {/* Eyebrow Label: Gold with wide tracking and flanking thin lines */}
           {data.eyebrow_label && (
@@ -234,15 +234,15 @@ export default function CosmeticsHeroSection() {
                   <div className="flex h-11 w-11 sm:h-9.5 sm:w-9.5 md:h-10.5 md:w-10.5 lg:h-[52px] lg:w-[52px] shrink-0 items-center justify-center rounded-full bg-[#0F2A4A] ring-2 ring-[#B8934A] ring-offset-[3px] ring-offset-white shadow-[0_2px_8px_rgba(15,42,74,0.18)] text-[#B8934A] transition-all duration-300 ease-out motion-reduce:transition-none motion-reduce:transform-none group-hover/badge:-translate-y-0.5 group-hover/badge:ring-[#C9A24B] group-hover/badge:shadow-[0_4px_14px_rgba(184,147,74,0.35)]">
                     <ShieldCheck className="h-5 w-5 sm:h-4.5 sm:w-4.5 md:h-5 md:w-5 lg:h-6 lg:w-6 stroke-[2]" />
                   </div>
-                  <div className="flex flex-col justify-center text-left leading-tight">
-                    <span className="font-serif text-[14.5px] sm:text-[12.5px] md:text-[13.5px] lg:text-[16.5px] font-bold text-[#0F2A4A] tracking-tight whitespace-nowrap">
+                  <div className="flex flex-col justify-center text-left leading-tight min-w-0">
+                    <span className="font-serif text-[14.5px] sm:text-[12.5px] md:text-[13.5px] lg:text-[16.5px] font-bold text-[#0F2A4A] tracking-tight whitespace-normal sm:whitespace-nowrap">
                       {renderBadgeTitle(
                         data.extra_data?.stat_trusted_year
                           ? `Trusted since ${data.extra_data.stat_trusted_year}`
                           : "Trusted since 2026"
                       )}
                     </span>
-                    <span className="font-sans text-[11px] sm:text-[9.5px] md:text-[10px] lg:text-[12px] text-[#0F2A4A]/70 font-normal tracking-[0.03em] sm:tracking-normal lg:tracking-[0.03em] mt-0.5 whitespace-nowrap">
+                    <span className="font-sans text-[11px] sm:text-[9.5px] md:text-[10px] lg:text-[12px] text-[#0F2A4A]/70 font-normal tracking-[0.03em] sm:tracking-normal lg:tracking-[0.03em] mt-0.5 whitespace-normal sm:whitespace-nowrap">
                       {data.extra_data?.stat_trusted_sub || "Verified Quality"}
                     </span>
                   </div>
@@ -257,15 +257,15 @@ export default function CosmeticsHeroSection() {
                   <div className="flex h-11 w-11 sm:h-9.5 sm:w-9.5 md:h-10.5 md:w-10.5 lg:h-[52px] lg:w-[52px] shrink-0 items-center justify-center rounded-full bg-[#0F2A4A] ring-2 ring-[#B8934A] ring-offset-[3px] ring-offset-white shadow-[0_2px_8px_rgba(15,42,74,0.18)] text-[#B8934A] transition-all duration-300 ease-out motion-reduce:transition-none motion-reduce:transform-none group-hover/badge:-translate-y-0.5 group-hover/badge:ring-[#C9A24B] group-hover/badge:shadow-[0_4px_14px_rgba(184,147,74,0.35)]">
                     <Sparkles className="h-5 w-5 sm:h-4.5 sm:w-4.5 md:h-5 md:w-5 lg:h-6 lg:w-6 stroke-[2]" />
                   </div>
-                  <div className="flex flex-col justify-center text-left leading-tight">
-                    <span className="font-serif text-[14.5px] sm:text-[12.5px] md:text-[13.5px] lg:text-[16.5px] font-bold text-[#0F2A4A] tracking-tight whitespace-nowrap">
+                  <div className="flex flex-col justify-center text-left leading-tight min-w-0">
+                    <span className="font-serif text-[14.5px] sm:text-[12.5px] md:text-[13.5px] lg:text-[16.5px] font-bold text-[#0F2A4A] tracking-tight whitespace-normal sm:whitespace-nowrap">
                       {renderBadgeTitle(
                         data.extra_data?.stat_partners_count
                           ? `${data.extra_data.stat_partners_count} Brand Partners`
                           : "9+ Brand Partners"
                       )}
                     </span>
-                    <span className="font-sans text-[11px] sm:text-[9.5px] md:text-[10px] lg:text-[12px] text-[#0F2A4A]/70 font-normal tracking-[0.03em] sm:tracking-normal lg:tracking-[0.03em] mt-0.5 whitespace-nowrap">
+                    <span className="font-sans text-[11px] sm:text-[9.5px] md:text-[10px] lg:text-[12px] text-[#0F2A4A]/70 font-normal tracking-[0.03em] sm:tracking-normal lg:tracking-[0.03em] mt-0.5 whitespace-normal sm:whitespace-nowrap">
                       {data.extra_data?.stat_partners_sub || "Authorized Network"}
                     </span>
                   </div>
@@ -280,11 +280,11 @@ export default function CosmeticsHeroSection() {
                   <div className="flex h-11 w-11 sm:h-9.5 sm:w-9.5 md:h-10.5 md:w-10.5 lg:h-[52px] lg:w-[52px] shrink-0 items-center justify-center rounded-full bg-[#0F2A4A] ring-2 ring-[#B8934A] ring-offset-[3px] ring-offset-white shadow-[0_2px_8px_rgba(15,42,74,0.18)] text-[#B8934A] transition-all duration-300 ease-out motion-reduce:transition-none motion-reduce:transform-none group-hover/badge:-translate-y-0.5 group-hover/badge:ring-[#C9A24B] group-hover/badge:shadow-[0_4px_14px_rgba(184,147,74,0.35)]">
                     <Heart className="h-5 w-5 sm:h-4.5 sm:w-4.5 md:h-5 md:w-5 lg:h-6 lg:w-6 stroke-[2]" />
                   </div>
-                  <div className="flex flex-col justify-center text-left leading-tight">
-                    <span className="font-serif text-[14.5px] sm:text-[12.5px] md:text-[13.5px] lg:text-[16.5px] font-bold text-[#0F2A4A] tracking-tight whitespace-nowrap">
+                  <div className="flex flex-col justify-center text-left leading-tight min-w-0">
+                    <span className="font-serif text-[14.5px] sm:text-[12.5px] md:text-[13.5px] lg:text-[16.5px] font-bold text-[#0F2A4A] tracking-tight whitespace-normal sm:whitespace-nowrap">
                       {renderBadgeTitle(data.extra_data?.stat_authentic_badge || "100% Authentic")}
                     </span>
-                    <span className="font-sans text-[11px] sm:text-[9.5px] md:text-[10px] lg:text-[12px] text-[#0F2A4A]/70 font-normal tracking-[0.03em] sm:tracking-normal lg:tracking-[0.03em] mt-0.5 whitespace-nowrap">
+                    <span className="font-sans text-[11px] sm:text-[9.5px] md:text-[10px] lg:text-[12px] text-[#0F2A4A]/70 font-normal tracking-[0.03em] sm:tracking-normal lg:tracking-[0.03em] mt-0.5 whitespace-normal sm:whitespace-nowrap">
                       {data.extra_data?.stat_authentic_sub || "Dermatologist Approved"}
                     </span>
                   </div>

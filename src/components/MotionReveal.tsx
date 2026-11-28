@@ -25,6 +25,13 @@ export default function MotionReveal({
     const el = elementRef.current;
     if (!el) return;
 
+    // On mobile & tablet (< 1024px), reveal immediately with no hidden start state
+    if (window.innerWidth < 1024) {
+      setIsInstant(true);
+      setIsVisible(true);
+      return;
+    }
+
     // 1. Immediate check: if element is already within (or near) the viewport on initial load,
     // reveal immediately so content already on screen is visible without requiring any scroll
     const checkInitialVisibility = () => {
@@ -73,17 +80,17 @@ export default function MotionReveal({
 
     switch (direction) {
       case "up":
-        return "opacity-0 translate-y-8";
+        return "opacity-100 translate-y-0 lg:opacity-0 lg:translate-y-8";
       case "down":
-        return "opacity-0 -translate-y-8";
+        return "opacity-100 translate-y-0 lg:opacity-0 lg:-translate-y-8";
       case "left":
-        return "opacity-0 translate-x-8";
+        return "opacity-100 translate-x-0 lg:opacity-0 lg:translate-x-8";
       case "right":
-        return "opacity-0 -translate-x-8";
+        return "opacity-100 translate-x-0 lg:opacity-0 lg:-translate-x-8";
       case "none":
-        return "opacity-0 scale-95";
+        return "opacity-100 scale-100 lg:opacity-0 lg:scale-95";
       default:
-        return "opacity-0 translate-y-8";
+        return "opacity-100 translate-y-0 lg:opacity-0 lg:translate-y-8";
     }
   };
 

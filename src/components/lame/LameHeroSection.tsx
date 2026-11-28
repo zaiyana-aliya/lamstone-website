@@ -96,7 +96,7 @@ export default function LameHeroSection() {
   const badge2 = data.extra_data?.badge_2 || "CLINICALLY TESTED";
 
   return (
-    <section className="relative overflow-hidden min-h-[580px] lg:min-h-[640px] xl:min-h-[680px] flex items-center bg-[#F1E2CC]">
+    <section className="relative overflow-hidden min-h-0 lg:min-h-[640px] xl:min-h-[680px] flex items-center bg-[#F1E2CC]">
 
       {/* Background Photo with Left Edge Fade matching Cosmetics Hero */}
       <div
@@ -128,8 +128,8 @@ export default function LameHeroSection() {
       />
 
       {/* Foreground Content Container */}
-      <div className="relative z-10 mx-auto max-w-7xl w-full px-6 sm:px-8 lg:px-12 py-16 sm:py-20 lg:py-24">
-        <div className="max-w-md lg:max-w-[460px] xl:max-w-[500px] 2xl:max-w-[540px] space-y-7 sm:space-y-8">
+      <div className="relative z-10 mx-auto max-w-7xl w-full px-4 sm:px-8 lg:px-12 py-8 sm:py-10 lg:py-24">
+        <div className="max-w-md lg:max-w-[460px] xl:max-w-[500px] 2xl:max-w-[540px] space-y-5 sm:space-y-6 lg:space-y-8">
           {data.eyebrow_label && (
             <MotionReveal delay={100} direction="up">
               <div className="flex items-center gap-2.5 sm:gap-3">
@@ -144,7 +144,7 @@ export default function LameHeroSection() {
 
           <MotionReveal delay={250} direction="up">
             <div>
-              <h1 className="font-serif text-5xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-[#0F2A4A] leading-[1.06]">
+              <h1 className="font-serif text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-[#0F2A4A] leading-[1.06]">
                 {mainTitle}
               </h1>
               {subtitle && (

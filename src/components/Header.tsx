@@ -137,7 +137,7 @@ export default function Header() {
 
       {/* Mobile Navigation Drawer */}
       {mobileMenuOpen && (
-        <div className="lg:hidden border-b px-6 pt-4 pb-8 space-y-2 animate-in fade-in slide-in-from-top-2 duration-200 relative z-20 bg-[var(--brand-red,#B31942)] border-white/15 text-white shadow-xl">
+        <div className="lg:hidden border-b px-4 sm:px-6 pt-4 pb-6 space-y-2 animate-in fade-in slide-in-from-top-2 duration-200 relative z-20 bg-[var(--brand-red,#B31942)] border-white/15 text-white shadow-xl">
           {NAV_LINKS.map((link) => {
             const isActive = pathname === link.href;
             return (

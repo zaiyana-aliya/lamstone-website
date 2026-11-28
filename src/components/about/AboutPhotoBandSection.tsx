@@ -81,10 +81,10 @@ export default function AboutPhotoBandSection() {
       headlineColor="text-white [text-shadow:0_2px_12px_rgba(10,31,61,0.5)]"
       subheadlineColor="text-white/85"
       ornamentalDividerWidth="w-16 sm:w-20"
-      contentPaddingClass="py-12 sm:py-16"
-      minHeightClass="min-h-[420px] h-[60vh] lg:h-[65vh]"
+      contentPaddingClass="py-8 sm:py-10 lg:py-16"
+      minHeightClass="min-h-0 lg:min-h-[420px] lg:h-[65vh]"
       textAlign="left"
-      contentContainerClass="relative z-10 mx-auto max-w-6xl w-full px-8 sm:px-14 lg:px-20 xl:px-28 py-12 sm:py-16 text-left"
+      contentContainerClass="relative z-10 mx-auto max-w-6xl w-full px-4 sm:px-14 lg:px-20 xl:px-28 py-8 sm:py-10 lg:py-16 text-left"
       className="border-t border-[#0F2A4A]/20"
     />
   );

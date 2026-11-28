@@ -92,7 +92,7 @@ export default function PerfumesScentMatcher({
   return (
     <section
       id="scent-finder"
-      className="relative w-full bg-[#180E07] text-[#FAF4EB] py-16 sm:py-22 px-6 sm:px-10 lg:px-16 border-t border-[#C69A4C]/35 overflow-hidden"
+      className="relative w-full bg-[#180E07] text-[#FAF4EB] py-8 sm:py-10 lg:py-22 px-4 sm:px-10 lg:px-16 border-t border-[#C69A4C]/35 overflow-hidden"
     >
       {/* Background radial atmosphere */}
       <div
@@ -103,7 +103,7 @@ export default function PerfumesScentMatcher({
         aria-hidden="true"
       />
 
-      <div className="max-w-5xl mx-auto w-full relative z-10 space-y-10">
+      <div className="max-w-5xl mx-auto w-full relative z-10 space-y-6 sm:space-y-8 lg:space-y-10">
         {/* Header */}
         <div className="text-center max-w-2xl mx-auto space-y-2.5">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#C69A4C]/15 border border-[#C69A4C]/35 text-[11px] tracking-[0.25em] text-[#F0C366] font-semibold uppercase">
@@ -128,9 +128,9 @@ export default function PerfumesScentMatcher({
                 key={m.id}
                 type="button"
                 onClick={() => setSelectedMood(m.id as any)}
-                className={`inline-flex items-center gap-2.5 px-6 py-3 rounded-full text-xs sm:text-sm font-semibold tracking-wide transition-all duration-300 cursor-pointer ${
+                className={`inline-flex items-center gap-2 px-4 py-2.5 sm:px-6 sm:py-3 rounded-full text-xs sm:text-sm font-semibold tracking-wide transition-all duration-300 cursor-pointer ${
                   isSelected
-                    ? "bg-gradient-to-r from-[#C69A4C] to-[#E2BC6A] text-[#0A1628] shadow-[0_4px_20px_rgba(198,154,76,0.4)] scale-105"
+                    ? "bg-gradient-to-r from-[#C69A4C] to-[#E2BC6A] text-[#0A1628] shadow-[0_4px_20px_rgba(198,154,76,0.4)] sm:scale-105"
                     : "bg-white/5 text-[#FAF4EB]/80 hover:text-white hover:bg-white/10 border border-white/10"
                 }`}
               >
@@ -143,7 +143,7 @@ export default function PerfumesScentMatcher({
 
         {/* Active Match Showcase Card */}
         <div
-          className={`rounded-[26px] bg-gradient-to-br ${current.perfume.cardBg} border ${current.perfume.borderColor} p-6 sm:p-10 shadow-[0_24px_60px_rgba(0,0,0,0.7)] transition-all duration-500`}
+          className={`rounded-[26px] bg-gradient-to-br ${current.perfume.cardBg} border ${current.perfume.borderColor} p-5 sm:p-7 lg:p-10 shadow-[0_24px_60px_rgba(0,0,0,0.7)] transition-all duration-500`}
         >
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
             {/* Left: Flacon Showcase */}

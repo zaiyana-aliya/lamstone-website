@@ -69,7 +69,7 @@ export default function PerfumesCategoryGrid({ onSelectCategory }: PerfumesCateg
   return (
     <section
       id="categories"
-      className="relative w-full bg-[#081426] text-[#FAF4EB] py-16 sm:py-20 px-6 sm:px-10 lg:px-16 border-t border-[#C69A4C]/25 overflow-hidden"
+      className="relative w-full bg-[#081426] text-[#FAF4EB] py-8 sm:py-10 lg:py-20 px-4 sm:px-10 lg:px-16 border-t border-[#C69A4C]/25 overflow-hidden"
     >
       {/* Ambient Jewel Glows */}
       <div
@@ -83,7 +83,7 @@ export default function PerfumesCategoryGrid({ onSelectCategory }: PerfumesCateg
         aria-hidden="true"
       />
 
-      <div className="max-w-6xl mx-auto w-full relative z-10 space-y-12">
+      <div className="max-w-6xl mx-auto w-full relative z-10 space-y-6 sm:space-y-8 lg:space-y-12">
         {/* Section Header (Inspired by MYOP "Explore Scents") */}
         <div className="text-center max-w-2xl mx-auto space-y-2.5">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#C69A4C]/15 border border-[#C69A4C]/35 text-[11px] tracking-[0.25em] text-[#F0C366] font-semibold uppercase">
@@ -106,7 +106,7 @@ export default function PerfumesCategoryGrid({ onSelectCategory }: PerfumesCateg
               <div
                 key={cat.id}
                 onClick={() => handleCategoryClick(cat.id)}
-                className={`group relative flex flex-col justify-between rounded-[24px] bg-gradient-to-b ${cat.bgGradient} border ${cat.borderColor} p-7 sm:p-8 shadow-[0_18px_40px_rgba(0,0,0,0.6)] hover:-translate-y-2 hover:shadow-[0_24px_50px_rgba(0,0,0,0.8)] transition-all duration-300 cursor-pointer overflow-hidden`}
+                className={`group relative flex flex-col justify-between rounded-[24px] bg-gradient-to-b ${cat.bgGradient} border ${cat.borderColor} p-5 sm:p-6 lg:p-8 shadow-[0_18px_40px_rgba(0,0,0,0.6)] hover:-translate-y-2 hover:shadow-[0_24px_50px_rgba(0,0,0,0.8)] transition-all duration-300 cursor-pointer overflow-hidden`}
               >
                 {/* Radial Glow on hover */}
                 <div

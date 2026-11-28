@@ -125,7 +125,7 @@ export default function HomePerfumesBanner() {
       ref={containerRef}
       onMouseMove={handleMouseMove}
       onMouseLeave={handleMouseLeave}
-      className="relative overflow-hidden py-16 sm:py-20 lg:py-24 text-[#FAF4EB] select-none border-y border-[#C69A4C]/30"
+      className="relative overflow-hidden py-8 sm:py-10 lg:py-24 text-[#FAF4EB] select-none border-y border-[#C69A4C]/30"
       style={{
         background: "linear-gradient(135deg, #071224 0%, #0B1A33 40%, #10274D 70%, #071224 100%)",
       }}
@@ -150,11 +150,11 @@ export default function HomePerfumesBanner() {
         </svg>
       </div>
 
-      <div className="mx-auto max-w-7xl w-full px-6 sm:px-8 lg:px-12 relative z-10">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+      <div className="mx-auto max-w-7xl w-full px-4 sm:px-8 lg:px-12 relative z-10">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 lg:gap-14 items-center">
           
           {/* Left Column: Editorial Brand & Fragrance Info */}
-          <div className="lg:col-span-7 flex flex-col items-center lg:items-start text-center lg:text-left space-y-6 sm:space-y-7">
+          <div className="lg:col-span-7 flex flex-col items-center lg:items-start text-center lg:text-left space-y-4 sm:space-y-6 lg:space-y-7">
             
             {/* Eyebrow with gold jewel badge */}
             <MotionReveal delay={100} direction="up">
@@ -345,7 +345,7 @@ export default function HomePerfumesBanner() {
               <div className="relative w-full flex flex-col items-center -mt-1 z-10 select-none">
                 {/* Upper Tier */}
                 <div
-                  className="relative w-[250px] sm:w-[290px] h-7 rounded-[100%] bg-gradient-to-r from-[#2B1B0A] via-[#483114] to-[#2B1B0A] border-t-2 border-[#F0C366] shadow-[0_0_22px_rgba(240,195,102,0.45),0_8px_20px_rgba(0,0,0,0.8)] overflow-hidden"
+                  className="relative w-[220px] sm:w-[290px] max-w-full h-7 rounded-[100%] bg-gradient-to-r from-[#2B1B0A] via-[#483114] to-[#2B1B0A] border-t-2 border-[#F0C366] shadow-[0_0_22px_rgba(240,195,102,0.45),0_8px_20px_rgba(0,0,0,0.8)] overflow-hidden"
                   aria-hidden="true"
                 >
                   <div className="absolute inset-0 bg-gradient-to-b from-white/20 via-transparent to-black/60 rounded-[100%]" />
@@ -354,7 +354,7 @@ export default function HomePerfumesBanner() {
 
                 {/* Lower Tier */}
                 <div
-                  className="relative w-[290px] sm:w-[330px] h-5 rounded-[100%] bg-gradient-to-b from-[#1C1206] to-[#0A0704] border-t border-[#C69A4C]/40 shadow-[0_20px_45px_rgba(0,0,0,0.95)] -mt-3 z-0"
+                  className="relative w-[260px] sm:w-[330px] max-w-full h-5 rounded-[100%] bg-gradient-to-b from-[#1C1206] to-[#0A0704] border-t border-[#C69A4C]/40 shadow-[0_20px_45px_rgba(0,0,0,0.95)] -mt-3 z-0"
                   aria-hidden="true"
                 >
                   <div className="absolute inset-x-10 top-0 h-[1px] bg-gradient-to-r from-transparent via-[#C69A4C]/60 to-transparent" />
@@ -362,7 +362,7 @@ export default function HomePerfumesBanner() {
 
                 {/* Ambient Golden Floor Pool */}
                 <div
-                  className="w-[250px] sm:w-[300px] h-5 rounded-[100%] bg-[#F0C366]/20 blur-[14px] -mt-2 -z-10"
+                  className="w-[220px] sm:w-[300px] max-w-full h-5 rounded-[100%] bg-[#F0C366]/20 blur-[14px] -mt-2 -z-10"
                   aria-hidden="true"
                 />
               </div>

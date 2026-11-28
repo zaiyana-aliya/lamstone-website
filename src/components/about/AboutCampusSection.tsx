@@ -169,7 +169,7 @@ export default function AboutCampusSection() {
     <section
       ref={sectionRef}
       id="campus"
-      className="relative overflow-hidden py-28 sm:py-32 lg:py-36 xl:py-40 min-h-[620px] lg:min-h-[680px] flex items-center"
+      className="relative overflow-hidden py-8 sm:py-10 lg:py-36 xl:py-40 min-h-0 lg:min-h-[680px] flex items-center"
       style={{
         background:
           "var(--about-campus-gradient, linear-gradient(to bottom, #FFFDF9 0%, #F6F1E8 30%, #E9EDF0 65%, #D6E2EE 100%))",
@@ -277,13 +277,12 @@ export default function AboutCampusSection() {
         </svg>
       </div>
 
-      <div className="relative z-10 mx-auto max-w-6xl w-full px-6 sm:px-8 lg:px-12">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
-          {/* Mobile Campus Photo (above text, full-width with bottom edge fade) */}
+      <div className="relative z-10 mx-auto max-w-6xl w-full px-4 sm:px-8 lg:px-12">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 lg:gap-16 items-center">
+          {/* Mobile Campus Photo (above text, full-width rounded container) */}
           <div className="block lg:hidden w-full">
             <div
-              className="relative w-full h-[300px] sm:h-[380px] overflow-hidden select-none bg-transparent"
-              style={CAMPUS_MOBILE_MASK_STYLE}
+              className="relative w-full aspect-[4/3] sm:aspect-[16/10] rounded-2xl overflow-hidden select-none bg-transparent shadow-sm"
             >
               <div
                 className={`relative h-full w-full transition-transform duration-[1200ms] ease-out motion-reduce:transition-none motion-reduce:transform-none ${
@@ -360,10 +359,10 @@ export default function AboutCampusSection() {
 
             {/* Manufacturing Units Card: two rows, frosted glass, 24px 28px padding, 20px row gap (Delay 270ms) */}
             {data.cta_label && data.cta_url && (
-              <MotionReveal delay={270} direction="up" className="pt-7 sm:pt-8">
+              <MotionReveal delay={270} direction="up" className="pt-5 sm:pt-7 lg:pt-8">
                 <Link
                   href={data.cta_url}
-                  className="group relative overflow-hidden flex flex-col gap-5 rounded-2xl sm:rounded-[24px] bg-white/85 backdrop-blur-md border border-[#B8934A]/35 px-6 py-5 sm:px-7 sm:py-6 shadow-[0_14px_32px_rgba(15,42,74,0.12)] hover:-translate-y-[3px] transition-all duration-300 w-full max-w-[490px]"
+                  className="group relative overflow-hidden flex flex-col gap-4 sm:gap-5 rounded-2xl sm:rounded-[24px] bg-white/85 backdrop-blur-md border border-[#B8934A]/35 p-4 sm:px-7 sm:py-6 shadow-[0_14px_32px_rgba(15,42,74,0.12)] hover:-translate-y-[3px] transition-all duration-300 w-full max-w-[490px]"
                 >
                   {/* Top Row: Navy Pin Circle (44px), Label beside it, and Navy Arrow Button (40px) on far right */}
                   <div className="flex items-center justify-between w-full">

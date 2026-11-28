@@ -84,7 +84,7 @@ export default function HomeCoreDivisions() {
           : divisions.length === 2
           ? "lg:grid-cols-2"
           : "md:grid-cols-2 lg:grid-cols-3"
-      } gap-8 sm:gap-10 items-stretch`}
+      } gap-6 sm:gap-8 lg:gap-10 items-stretch`}
     >
       {divisions.map((item, index) => {
         const badgeIcon = resolveBadgeIcon(item.badge_label);
@@ -96,7 +96,7 @@ export default function HomeCoreDivisions() {
             direction="up"
             className="h-full flex flex-col"
           >
-            <div className="group flex flex-col justify-between rounded-2xl border border-[var(--border)] border-t-4 border-t-[var(--accent)] bg-[var(--surface)] p-8 sm:p-10 lg:p-12 shadow-[0_4px_24px_-4px_var(--shadow-color)] hover:shadow-[0_24px_48px_-10px_var(--shadow-color)] hover:-translate-y-1.5 transition-all duration-300 ease-out h-full w-full">
+            <div className="group flex flex-col justify-between rounded-2xl border border-[var(--border)] border-t-4 border-t-[var(--accent)] bg-[var(--surface)] p-5 sm:p-8 lg:p-12 shadow-[0_4px_24px_-4px_var(--shadow-color)] hover:shadow-[0_24px_48px_-10px_var(--shadow-color)] hover:-translate-y-1.5 transition-all duration-300 ease-out h-full w-full">
               <div className="flex-1 flex flex-col">
                 {/* Division Photography with ratio 16/10 */}
                 <div
@@ -149,7 +149,7 @@ export default function HomeCoreDivisions() {
                 </div>
 
                 {/* Text content area with breathing room */}
-                <div className="pt-7 sm:pt-9 space-y-6 flex-1 flex flex-col">
+                <div className="pt-5 sm:pt-7 lg:pt-9 space-y-4 sm:space-y-6 flex-1 flex flex-col">
                   <div className="space-y-3 shrink-0">
                     <span className="block h-[3.5px] w-12 bg-[var(--accent)]" />
                     <h3 className="font-serif text-2xl sm:text-3xl font-medium text-[var(--heading)]">
@@ -163,7 +163,7 @@ export default function HomeCoreDivisions() {
               </div>
 
               {/* Action link */}
-              <div className="pt-8 mt-8 border-t border-[var(--border)]">
+              <div className="pt-5 mt-5 sm:pt-6 sm:mt-6 lg:pt-8 lg:mt-8 border-t border-[var(--border)]">
                 <Link
                   href={item.link_url || "/about"}
                   className="group/link inline-flex items-center gap-2 text-sm font-semibold text-[var(--accent-text)] hover:text-[var(--primary)] transition-colors duration-200"

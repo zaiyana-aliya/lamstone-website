@@ -15,11 +15,11 @@ export default function PerfumesConciergeSection({
   return (
     <section
       id="contact"
-      className="relative w-full bg-[#0A1628] text-[#FAF4EB] py-14 sm:py-18 px-6 sm:px-10 lg:px-16 border-b border-[#C69A4C]/30 overflow-hidden"
+      className="relative w-full bg-[#0A1628] text-[#FAF4EB] py-8 sm:py-10 lg:py-18 px-4 sm:px-10 lg:px-16 border-b border-[#C69A4C]/30 overflow-hidden"
     >
       <div className="max-w-4xl mx-auto w-full relative z-10">
         {/* Compact Luxury Concierge Box */}
-        <div className="rounded-[22px] bg-[#101D33] border border-[#C69A4C]/45 p-6 sm:p-10 shadow-[0_20px_48px_rgba(0,0,0,0.65)] space-y-8">
+        <div className="rounded-[22px] bg-[#101D33] border border-[#C69A4C]/45 p-5 sm:p-7 lg:p-10 shadow-[0_20px_48px_rgba(0,0,0,0.65)] space-y-5 sm:space-y-8">
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 border-b border-[#C69A4C]/20 pb-6">
             <div>
               <p className="text-[11px] sm:text-xs tracking-[0.28em] text-[#E5BA62] font-semibold uppercase">
@@ -60,7 +60,7 @@ export default function PerfumesConciergeSection({
 
           {/* Action Row */}
           <div className="flex flex-wrap items-center justify-between gap-4 pt-2">
-            <div className="flex items-center gap-3">
+            <div className="flex flex-wrap items-center gap-3">
               <a
                 href="#collection"
                 onClick={(e) => {

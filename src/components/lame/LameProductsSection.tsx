@@ -106,7 +106,7 @@ export default function LameProductsSection() {
 
   return (
     <>
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-7 lg:gap-8 items-stretch max-w-5xl mx-auto">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6 lg:gap-8 items-stretch max-w-5xl mx-auto">
         {products.map((product, idx) => {
           return (
             <MotionReveal
@@ -115,7 +115,7 @@ export default function LameProductsSection() {
               direction="up"
               className="h-full flex flex-col"
             >
-              <div className="group relative overflow-hidden rounded-2xl border border-[#B8934A]/30 border-t-2 border-t-[#B8934A] bg-white p-7 sm:p-9 shadow-[0_4px_20px_-4px_rgba(15,42,74,0.12),0_2px_6px_-2px_rgba(15,42,74,0.06)] hover:shadow-[0_16px_36px_-8px_rgba(15,42,74,0.20)] hover:border-[#B8934A]/60 hover:-translate-y-1.5 transition-all duration-300 ease-out h-full flex flex-col justify-between">
+              <div className="group relative overflow-hidden rounded-2xl border border-[#B8934A]/30 border-t-2 border-t-[#B8934A] bg-white p-5 sm:p-6 lg:p-9 shadow-[0_4px_20px_-4px_rgba(15,42,74,0.12),0_2px_6px_-2px_rgba(15,42,74,0.06)] hover:shadow-[0_16px_36px_-8px_rgba(15,42,74,0.20)] hover:border-[#B8934A]/60 hover:-translate-y-1.5 transition-all duration-300 ease-out h-full flex flex-col justify-between">
                 <div className="space-y-6">
                   <div className="overflow-hidden rounded-xl shadow-xs aspect-square relative group/img bg-[#FBF7F0] shrink-0">
                     <Image

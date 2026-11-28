@@ -47,8 +47,8 @@ export default function CosmeticsVisualBand() {
   if (data.is_active === false) return null;
 
   return (
-    <section className="relative w-full overflow-hidden bg-[#EAEFF5] py-16 sm:py-20 lg:py-24 select-none border-y border-[#0F2A4A]/10">
-      <div className="relative z-10 mx-auto max-w-5xl w-full px-6 sm:px-8 lg:px-12 text-center">
+    <section className="relative w-full overflow-hidden bg-[#EAEFF5] py-8 sm:py-10 lg:py-24 select-none border-y border-[#0F2A4A]/10">
+      <div className="relative z-10 mx-auto max-w-5xl w-full px-4 sm:px-8 lg:px-12 text-center">
         <MotionReveal direction="up">
           <div className="flex flex-col items-center justify-center space-y-4">
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-[42px] font-bold text-[#0F2A4A] tracking-tight leading-tight">

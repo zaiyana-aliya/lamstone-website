@@ -120,6 +120,13 @@ export default function LeadershipSection() {
     const el = sectionRef.current;
     if (!el) return;
 
+    if (window.innerWidth < 1024) {
+      setIsInView(true);
+      return () => {
+        isMounted = false;
+      };
+    }
+
     // 1. Immediate check: if section is already within (or near) the viewport on initial load,
     // reveal immediately so content already on screen animates in without requiring any scroll
     const checkInitialVisibility = () => {
@@ -165,7 +172,7 @@ export default function LeadershipSection() {
     <section
       ref={sectionRef}
       id="leadership"
-      className="relative overflow-hidden min-h-[700px] lg:min-h-[80vh] bg-[#F6EEDF] flex items-center py-16 lg:py-20 scroll-mt-24"
+      className="relative overflow-hidden min-h-0 lg:min-h-[80vh] bg-[#F6EEDF] flex items-center py-10 sm:py-12 lg:py-20 scroll-mt-24"
     >
       {/* 1px gold hairline along section top and bottom edges (rgba(184,147,74,.55)) */}
       <div className="absolute top-0 inset-x-0 h-[1px] bg-[rgba(184,147,74,0.55)] pointer-events-none z-20" aria-hidden="true" />
@@ -205,13 +212,12 @@ export default function LeadershipSection() {
         <BotanicalLeafWatermark opacity={0.08} width={260} height={380} color="#B8934A" />
       </div>
 
-      <div className="relative z-10 mx-auto max-w-6xl w-full px-6 sm:px-8 lg:px-12">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 xl:gap-16 items-center">
-          {/* Mobile Portrait (above quote, full-width with bottom edge fade) */}
-          <div className="block lg:hidden w-full mb-2">
+      <div className="relative z-10 mx-auto max-w-6xl w-full px-4 sm:px-8 lg:px-12">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 lg:gap-14 xl:gap-16 items-center">
+          {/* Mobile Portrait (above quote, full-width with rounded container) */}
+          <div className="block lg:hidden w-full">
             <div
-              className="relative w-full h-[380px] sm:h-[440px] select-none bg-transparent"
-              style={LEADERSHIP_MOBILE_MASK_STYLE}
+              className="relative w-full aspect-[4/5] sm:aspect-[16/10] max-h-[380px] sm:max-h-[420px] rounded-2xl overflow-hidden select-none bg-transparent"
             >
               <div
                 className={`relative h-full w-full transition-transform duration-[1200ms] ease-out motion-reduce:transition-none motion-reduce:transform-none ${
@@ -245,18 +251,17 @@ export default function LeadershipSection() {
           <div className="hidden lg:block lg:col-span-5 min-h-[460px] lg:min-h-[520px] pointer-events-none" aria-hidden="true" />
 
           {/* Right Column: Editorial Quote & Name Block (starts at ~52vw, vertically centred against photo) */}
-          <div className="lg:col-span-7 lg:pl-6 xl:pl-10 relative z-10 flex flex-col justify-center space-y-6 sm:space-y-7">
+          <div className="lg:col-span-7 lg:pl-6 xl:pl-10 relative z-10 flex flex-col justify-center space-y-4 sm:space-y-6 lg:space-y-7">
             {/* Top Eyebrow Label with Gold Thin Lines */}
             <div
               className={`flex items-center gap-2.5 sm:gap-3 transition-all duration-500 ease-out will-change-transform motion-reduce:transition-none motion-reduce:transform-none ${
-                isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-3"
+                isInView ? "opacity-100 translate-y-0" : "opacity-100 translate-y-0 lg:opacity-0 lg:translate-y-3"
               }`}
               style={{ transitionDelay: "90ms" }}
             >
               <span className="h-[1px] w-6 sm:w-10 bg-[#B8934A]/50" />
               <span
-                className="text-[14px] sm:text-[15px] uppercase tracking-[0.28em] font-sans font-extrabold text-[#B8934A]"
-                style={{ fontSize: "15px", fontWeight: 800 }}
+                className="text-[13px] sm:text-[15px] uppercase tracking-[0.22em] sm:tracking-[0.28em] font-sans font-extrabold text-[#B8934A]"
               >
                 {displayEyebrow}
               </span>
@@ -268,7 +273,7 @@ export default function LeadershipSection() {
               {/* Quote text block (fades up in sequence: delay 180ms) */}
               <div
                 className={`relative transition-all duration-700 ease-out will-change-transform motion-reduce:transition-none motion-reduce:transform-none ${
-                  isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
+                  isInView ? "opacity-100 translate-y-0" : "opacity-100 translate-y-0 lg:opacity-0 lg:translate-y-4"
                 }`}
                 style={{ transitionDelay: "180ms" }}
               >
@@ -282,16 +287,16 @@ export default function LeadershipSection() {
                   aria-hidden="true"
                 />
 
-                {/* Opening quote mark: raised to ~60px with ~10px space below */}
+                {/* Opening quote mark */}
                 <span
-                  className="block font-serif text-[60px] leading-none text-[#B8934A] select-none pointer-events-none mb-[10px]"
+                  className="block font-serif text-[44px] sm:text-[60px] leading-none text-[#B8934A] select-none pointer-events-none mb-1 sm:mb-[10px]"
                   aria-hidden="true"
                 >
                   &ldquo;
                 </span>
 
-                {/* Quote text: italic serif navy #0F2A4A, line-height 1.5, increased by 6%, max-w 580px, key phrase in gold */}
-                <blockquote className="font-serif italic text-[27.5px] sm:text-[29.5px] lg:text-[32.5px] text-[#0F2A4A] leading-[1.5] max-w-[580px] tracking-tight">
+                {/* Quote text: italic serif navy #0F2A4A, line-height 1.5, max-w 580px, key phrase in gold */}
+                <blockquote className="font-serif italic text-[22px] sm:text-[29.5px] lg:text-[32.5px] text-[#0F2A4A] leading-[1.45] sm:leading-[1.5] max-w-[580px] tracking-tight">
                   {renderQuoteText(data.description)}
                   <span
                     className="text-[#B8934A] font-serif not-italic ml-1 inline-block select-none"
@@ -304,8 +309,8 @@ export default function LeadershipSection() {
 
               {/* Thin gold hairline (about 72px) with small diamond under quote (fades up in sequence: delay 270ms) */}
               <div
-                className={`flex items-center gap-1.5 w-[72px] mt-7 sm:mt-8 transition-all duration-700 ease-out will-change-transform motion-reduce:transition-none motion-reduce:transform-none ${
-                  isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
+                className={`flex items-center gap-1.5 w-[72px] mt-5 sm:mt-7 lg:mt-8 transition-all duration-700 ease-out will-change-transform motion-reduce:transition-none motion-reduce:transform-none ${
+                  isInView ? "opacity-100 translate-y-0" : "opacity-100 translate-y-0 lg:opacity-0 lg:translate-y-4"
                 }`}
                 style={{ transitionDelay: "270ms" }}
                 aria-hidden="true"
@@ -317,16 +322,15 @@ export default function LeadershipSection() {
 
               {/* Name & Title block in quote column below diamond hairline (fades up in sequence: delay 360ms) */}
               <div
-                className={`mt-[18px] transition-all duration-700 ease-out will-change-transform motion-reduce:transition-none motion-reduce:transform-none ${
-                  isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
+                className={`mt-4 sm:mt-[18px] transition-all duration-700 ease-out will-change-transform motion-reduce:transition-none motion-reduce:transform-none ${
+                  isInView ? "opacity-100 translate-y-0" : "opacity-100 translate-y-0 lg:opacity-0 lg:translate-y-4"
                 }`}
                 style={{ transitionDelay: "360ms" }}
               >
                 {/* Name: plain uppercase style with visible crossbar and 0.1em tracking */}
                 <h3
-                  className="font-serif text-[1.68rem] font-extrabold text-[#0F2A4A] tracking-[0.1em] leading-tight"
+                  className="font-serif text-[1.4rem] sm:text-[1.68rem] font-extrabold text-[#0F2A4A] tracking-[0.08em] sm:tracking-[0.1em] leading-tight"
                   style={{
-                    fontSize: "1.68rem",
                     fontWeight: 800,
                     textTransform: "uppercase",
                     fontVariantLigatures: "none",
@@ -337,8 +341,7 @@ export default function LeadershipSection() {
                   {renderHeadingWithCrossbar(data.heading)}
                 </h3>
                 <p
-                  className="mt-[8px] font-sans text-[0.9rem] uppercase tracking-[0.24em] font-extrabold text-[#B8934A] leading-none"
-                  style={{ fontSize: "0.9rem", fontWeight: 800 }}
+                  className="mt-2 font-sans text-xs sm:text-[0.9rem] uppercase tracking-[0.18em] sm:tracking-[0.24em] font-extrabold text-[#B8934A] leading-snug"
                 >
                   {data.designation}
                 </p>

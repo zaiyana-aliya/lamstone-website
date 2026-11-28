@@ -83,10 +83,7 @@ export default function CareersHeroSection({ initialData }: { initialData?: Care
 
   return (
     <section
-      className="relative w-full overflow-hidden bg-[#F1E2CC] min-h-[calc(100vh-var(--header-height,77px))] min-h-[calc(100svh-var(--header-height,77px))] flex items-center"
-      style={{
-        minHeight: "calc(100svh - var(--header-height, 77px))",
-      }}
+      className="relative w-full overflow-hidden bg-[#F1E2CC] min-h-0 lg:min-h-[calc(100svh-var(--header-height,77px))] flex items-center"
     >
       {/* Background Photo — Right-anchored with smooth left dissolution */}
       <div
@@ -124,7 +121,7 @@ export default function CareersHeroSection({ initialData }: { initialData?: Care
       />
 
       {/* Foreground Content Container */}
-      <div className="relative z-10 w-full pl-6 sm:pl-8 lg:pl-10 xl:pl-14 pr-6 sm:pr-8 lg:pr-12 py-16 sm:py-16 lg:py-16 xl:py-20 h-full flex flex-col justify-center">
+      <div className="relative z-10 w-full px-4 sm:px-8 lg:pl-10 lg:pr-12 xl:pl-14 py-8 sm:py-10 lg:py-16 xl:py-20 h-full flex flex-col justify-center">
         <div className="max-w-md sm:max-w-2xl lg:max-w-[580px] xl:max-w-[650px] 2xl:max-w-[690px] space-y-4 sm:space-y-4.5 lg:space-y-3.5 xl:space-y-4 my-auto">
           {/* Eyebrow Label: Gold with wide tracking and flanking thin lines */}
           {data.eyebrow_label && (
@@ -177,12 +174,12 @@ export default function CareersHeroSection({ initialData }: { initialData?: Care
                   <div className="flex h-11 w-11 sm:h-9.5 sm:w-9.5 md:h-10.5 md:w-10.5 lg:h-[48px] lg:w-[48px] shrink-0 items-center justify-center rounded-full bg-[#0F2A4A] ring-2 ring-[#B8934A] ring-offset-[3px] ring-offset-white shadow-[0_2px_8px_rgba(15,42,74,0.18)] text-[#B8934A] transition-all duration-300 ease-out group-hover/badge:-translate-y-0.5 group-hover/badge:ring-[#C9A24B] group-hover/badge:shadow-[0_4px_14px_rgba(184,147,74,0.35)]">
                     <ShieldCheck className="h-5 w-5 sm:h-4.5 sm:w-4.5 md:h-5 md:w-5 lg:h-5.5 lg:w-5.5 stroke-[2]" />
                   </div>
-                  <div className="flex flex-col justify-center text-left leading-tight">
-                    <span className="font-serif text-[14px] sm:text-[12px] md:text-[13px] lg:text-[15.5px] font-bold text-[#0F2A4A] tracking-tight whitespace-nowrap">
+                  <div className="flex flex-col justify-center text-left leading-tight min-w-0">
+                    <span className="font-serif text-[14px] sm:text-[12px] md:text-[13px] lg:text-[15.5px] font-bold text-[#0F2A4A] tracking-tight whitespace-normal sm:whitespace-nowrap">
                       {extra.badge1_label ? `${extra.badge1_label} ` : ""}
                       {extra.badge1_title || "Opportunity"}
                     </span>
-                    <span className="font-sans text-[11px] sm:text-[9.5px] md:text-[10px] lg:text-[11.5px] text-[#0F2A4A]/70 font-normal tracking-[0.03em] sm:tracking-normal lg:tracking-[0.03em] mt-0.5 whitespace-nowrap">
+                    <span className="font-sans text-[11px] sm:text-[9.5px] md:text-[10px] lg:text-[11.5px] text-[#0F2A4A]/70 font-normal tracking-[0.03em] sm:tracking-normal lg:tracking-[0.03em] mt-0.5 whitespace-normal sm:whitespace-nowrap">
                       {extra.badge1_subtitle || "Fair Workplace"}
                     </span>
                   </div>
@@ -197,12 +194,12 @@ export default function CareersHeroSection({ initialData }: { initialData?: Care
                   <div className="flex h-11 w-11 sm:h-9.5 sm:w-9.5 md:h-10.5 md:w-10.5 lg:h-[48px] lg:w-[48px] shrink-0 items-center justify-center rounded-full bg-[#0F2A4A] ring-2 ring-[#B8934A] ring-offset-[3px] ring-offset-white shadow-[0_2px_8px_rgba(15,42,74,0.18)] text-[#B8934A] transition-all duration-300 ease-out group-hover/badge:-translate-y-0.5 group-hover/badge:ring-[#C9A24B] group-hover/badge:shadow-[0_4px_14px_rgba(184,147,74,0.35)]">
                     <TrendingUp className="h-5 w-5 sm:h-4.5 sm:w-4.5 md:h-5 md:w-5 lg:h-5.5 lg:w-5.5 stroke-[2]" />
                   </div>
-                  <div className="flex flex-col justify-center text-left leading-tight">
-                    <span className="font-serif text-[14px] sm:text-[12px] md:text-[13px] lg:text-[15.5px] font-bold text-[#0F2A4A] tracking-tight whitespace-nowrap">
+                  <div className="flex flex-col justify-center text-left leading-tight min-w-0">
+                    <span className="font-serif text-[14px] sm:text-[12px] md:text-[13px] lg:text-[15.5px] font-bold text-[#0F2A4A] tracking-tight whitespace-normal sm:whitespace-nowrap">
                       {extra.badge2_label ? `${extra.badge2_label} ` : ""}
                       {extra.badge2_title || "Ecosystem"}
                     </span>
-                    <span className="font-sans text-[11px] sm:text-[9.5px] md:text-[10px] lg:text-[11.5px] text-[#0F2A4A]/70 font-normal tracking-[0.03em] sm:tracking-normal lg:tracking-[0.03em] mt-0.5 whitespace-nowrap">
+                    <span className="font-sans text-[11px] sm:text-[9.5px] md:text-[10px] lg:text-[11.5px] text-[#0F2A4A]/70 font-normal tracking-[0.03em] sm:tracking-normal lg:tracking-[0.03em] mt-0.5 whitespace-normal sm:whitespace-nowrap">
                       {extra.badge2_subtitle || "Active Pathways"}
                     </span>
                   </div>
@@ -217,11 +214,11 @@ export default function CareersHeroSection({ initialData }: { initialData?: Care
                   <div className="flex h-11 w-11 sm:h-9.5 sm:w-9.5 md:h-10.5 md:w-10.5 lg:h-[48px] lg:w-[48px] shrink-0 items-center justify-center rounded-full bg-[#0F2A4A] ring-2 ring-[#B8934A] ring-offset-[3px] ring-offset-white shadow-[0_2px_8px_rgba(15,42,74,0.18)] text-[#B8934A] transition-all duration-300 ease-out group-hover/badge:-translate-y-0.5 group-hover/badge:ring-[#C9A24B] group-hover/badge:shadow-[0_4px_14px_rgba(184,147,74,0.35)]">
                     <Sparkles className="h-5 w-5 sm:h-4.5 sm:w-4.5 md:h-5 md:w-5 lg:h-5.5 lg:w-5.5 stroke-[2]" />
                   </div>
-                  <div className="flex flex-col justify-center text-left leading-tight">
-                    <span className="font-serif text-[14px] sm:text-[12px] md:text-[13px] lg:text-[15.5px] font-bold text-[#0F2A4A] tracking-tight whitespace-nowrap">
+                  <div className="flex flex-col justify-center text-left leading-tight min-w-0">
+                    <span className="font-serif text-[14px] sm:text-[12px] md:text-[13px] lg:text-[15.5px] font-bold text-[#0F2A4A] tracking-tight whitespace-normal sm:whitespace-nowrap">
                       {extra.badge3_title || "Expanding Network"}
                     </span>
-                    <span className="font-sans text-[11px] sm:text-[9.5px] md:text-[10px] lg:text-[11.5px] text-[#0F2A4A]/70 font-normal tracking-[0.03em] sm:tracking-normal lg:tracking-[0.03em] mt-0.5 whitespace-nowrap">
+                    <span className="font-sans text-[11px] sm:text-[9.5px] md:text-[10px] lg:text-[11.5px] text-[#0F2A4A]/70 font-normal tracking-[0.03em] sm:tracking-normal lg:tracking-[0.03em] mt-0.5 whitespace-normal sm:whitespace-nowrap">
                       {extra.badge3_subtitle || "Kerala & South India"}
                     </span>
                   </div>

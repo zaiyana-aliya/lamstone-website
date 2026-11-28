@@ -66,8 +66,8 @@ export default function AboutMilestonesSection() {
   }, []);
 
   return (
-    <section className="relative bg-[#173A6B] text-white py-28 sm:py-32 lg:py-36 overflow-hidden">
-      <div className="relative z-10 mx-auto max-w-6xl w-full px-6 sm:px-8 lg:px-12 space-y-14 sm:space-y-18">
+    <section className="relative bg-[#173A6B] text-white py-8 sm:py-10 lg:py-36 overflow-hidden">
+      <div className="relative z-10 mx-auto max-w-6xl w-full px-4 sm:px-8 lg:px-12 space-y-6 sm:space-y-10 lg:space-y-18">
         {/* Section Header */}
         <MotionReveal direction="up">
           <div className="max-w-2xl space-y-3.5">
@@ -109,7 +109,7 @@ export default function AboutMilestonesSection() {
                     aria-hidden="true"
                   />
 
-                  <div className="group relative overflow-hidden rounded-[22px] border border-[#B8934A]/25 bg-[#FBF7F0] p-7 shadow-[0_1px_2px_rgba(15,42,74,0.06),0_12px_32px_rgba(15,42,74,0.08)] hover:shadow-[0_4px_8px_rgba(15,42,74,0.08),0_16px_40px_rgba(184,147,74,0.12)] hover:-translate-y-1 transition-all duration-300 h-full flex flex-col justify-between">
+                  <div className="group relative overflow-hidden rounded-[22px] border border-[#B8934A]/25 bg-[#FBF7F0] p-5 sm:p-7 shadow-[0_1px_2px_rgba(15,42,74,0.06),0_12px_32px_rgba(15,42,74,0.08)] hover:shadow-[0_4px_8px_rgba(15,42,74,0.08),0_16px_40px_rgba(184,147,74,0.12)] hover:-translate-y-1 transition-all duration-300 h-full flex flex-col justify-between">
                     <div className="space-y-4">
                       {/* Top Row: Year Pill Badge + Step Number in Gold */}
                       <div className="flex items-center justify-between">
@@ -131,7 +131,7 @@ export default function AboutMilestonesSection() {
                     </div>
 
                     {/* Bottom Milestone Label */}
-                    <div className="mt-6 pt-4 border-t border-[#0F2A4A]/10 flex items-center min-h-[28px]">
+                    <div className="mt-4 pt-3 sm:mt-6 sm:pt-4 border-t border-[#0F2A4A]/10 flex items-center min-h-0 lg:min-h-[28px]">
                       <span className="text-[10px] sm:text-[10.5px] uppercase tracking-[0.24em] font-sans font-semibold text-[#0F2A4A]">
                         {step.milestone_label}
                       </span>

@@ -169,7 +169,7 @@ export default function HeroSection() {
       {/* Foreground Blurred Plant Foliage at Bottom-Left Corner of Hero Area (Slide 1 only) */}
       <div
         className={`pointer-events-none absolute left-0 bottom-0 w-36 h-36 sm:w-44 sm:h-44 md:w-52 md:h-52 select-none z-10 mix-blend-multiply transition-opacity duration-700 ${
-          currentSlide === 0 ? "opacity-50" : "opacity-0"
+          currentSlide === 0 ? "opacity-50" : "hidden lg:block lg:opacity-0"
         }`}
         style={{
           maskImage: "radial-gradient(ellipse at bottom left, black 35%, transparent 75%)",
@@ -237,21 +237,21 @@ export default function HeroSection() {
       </div>
 
       {/* Standard Container Wrapper */}
-      <div className="relative z-10 mx-auto max-w-7xl w-full px-6 sm:px-8 lg:px-12 h-full">
-        <div className="grid grid-cols-1 lg:grid-cols-12 min-h-[510px] lg:h-[550px] items-center">
+      <div className="relative z-10 mx-auto max-w-7xl w-full px-4 sm:px-8 lg:px-12 h-full">
+        <div className="grid grid-cols-1 lg:grid-cols-12 min-h-0 lg:min-h-[510px] lg:h-[550px] items-center">
           {/* Left Column: Text & Features Content */}
-          <div className="lg:col-span-6 xl:col-span-6 py-6 lg:py-0 relative z-10 flex flex-col justify-center">
-            {/* Slide Content Area with Fixed Height and Centered Alignment */}
-            <div className="relative w-full h-[395px] sm:h-[410px] lg:h-[400px]">
+          <div className="lg:col-span-6 xl:col-span-6 pt-6 pb-2 lg:py-0 relative z-10 flex flex-col justify-center">
+            {/* Slide Content Area: fits content on mobile, fixed crossfade stage on desktop */}
+            <div className="relative w-full h-auto lg:h-[400px]">
               {slides.map((slide, index) => {
                 const isActive = currentSlide === index;
                 return (
                   <div
                     key={slide.id}
-                    className={`space-y-4 sm:space-y-4.5 text-left w-full max-w-lg xl:max-w-xl transition-all duration-700 ease-in-out absolute inset-0 flex flex-col justify-center ${
+                    className={`space-y-4 sm:space-y-4.5 text-left w-full max-w-lg xl:max-w-xl transition-all duration-700 ease-in-out flex-col justify-center ${
                       isActive
-                        ? "opacity-100 translate-x-0 pointer-events-auto z-10"
-                        : "opacity-0 -translate-x-4 pointer-events-none z-0"
+                        ? "relative lg:absolute lg:inset-0 flex opacity-100 translate-x-0 pointer-events-auto z-10"
+                        : "hidden lg:flex lg:absolute lg:inset-0 lg:opacity-0 lg:-translate-x-4 lg:pointer-events-none lg:z-0"
                     }`}
                     aria-hidden={!isActive}
                   >
@@ -413,14 +413,14 @@ export default function HeroSection() {
           {/* =========================================================================
               MOBILE RIGHT COLUMN: Photo with Rounded Corners and Floating Pill
              ========================================================================= */}
-          <div className="block lg:hidden relative w-full min-h-[320px] sm:min-h-[400px] rounded-2xl overflow-hidden my-6 shadow-md">
+          <div className="block lg:hidden relative w-full aspect-[4/3] sm:aspect-[16/10] rounded-2xl overflow-hidden mt-4 mb-6 shadow-md">
             {slides.map((slide, index) => {
               const isActive = currentSlide === index;
               return (
                 <div
                   key={slide.id}
                   className={`absolute inset-0 transition-opacity duration-700 ease-in-out ${
-                    isActive ? "opacity-100 z-10" : "opacity-0 z-0 pointer-events-none"
+                    isActive ? "opacity-100 z-10" : "hidden"
                   }`}
                 >
                   <Image

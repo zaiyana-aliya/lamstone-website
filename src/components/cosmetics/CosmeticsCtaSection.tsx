@@ -65,12 +65,12 @@ export default function CosmeticsCtaSection() {
   if (data.is_active === false) return null;
 
   return (
-    <section className="relative overflow-hidden bg-[#FBF7F0] py-24 sm:py-28 lg:py-32 border-t border-[#0F2A4A]/10 text-center">
+    <section className="relative overflow-hidden bg-[#FBF7F0] py-8 sm:py-10 lg:py-32 border-t border-[#0F2A4A]/10 text-center">
       {/* Subtle gold top and bottom hairlines */}
       <div className="absolute top-0 inset-x-0 h-[1px] bg-[rgba(184,147,74,0.40)] pointer-events-none" aria-hidden="true" />
       <div className="absolute bottom-0 inset-x-0 h-[1px] bg-[rgba(184,147,74,0.40)] pointer-events-none" aria-hidden="true" />
 
-      <div className="relative z-10 mx-auto max-w-7xl w-full px-6 sm:px-8 lg:px-12">
+      <div className="relative z-10 mx-auto max-w-7xl w-full px-4 sm:px-8 lg:px-12">
         <div className="mx-auto max-w-3xl space-y-6">
           <MotionReveal direction="up">
             {data.eyebrow_label && (

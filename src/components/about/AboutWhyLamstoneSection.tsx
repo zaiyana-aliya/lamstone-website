@@ -121,6 +121,14 @@ export default function AboutWhyLamstoneSection() {
     const el = sectionRef.current;
     if (!el) return;
 
+    if (window.innerWidth < 1024) {
+      setIsInView(true);
+      return () => {
+        isMounted = false;
+        window.removeEventListener("content_updated", handleUpdate);
+      };
+    }
+
     const checkInitialVisibility = () => {
       const rect = el.getBoundingClientRect();
       const windowHeight =
@@ -160,7 +168,7 @@ export default function AboutWhyLamstoneSection() {
     <section
       ref={sectionRef}
       id="why-lamstone"
-      className="scroll-mt-28 relative overflow-hidden py-24 sm:py-28 lg:py-32 bg-[#FFFDF9]"
+      className="scroll-mt-28 relative overflow-hidden py-8 sm:py-10 lg:py-32 bg-[#FFFDF9]"
     >
       {/* 1px gold hairline (rgba(184,147,74,.6)) along the very bottom edge where it meets navy footer */}
       <div
@@ -174,19 +182,19 @@ export default function AboutWhyLamstoneSection() {
         mask="radial-gradient(ellipse at center, transparent 30%, #000 78%)"
       />
 
-      <div className="relative z-10 mx-auto max-w-6xl w-full px-6 sm:px-8 lg:px-12">
+      <div className="relative z-10 mx-auto max-w-6xl w-full px-4 sm:px-8 lg:px-12">
         {/* Top Row: Two Columns (Text Left, Photo Right on Desktop; Photo 1st, Text 2nd on Mobile) */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 xl:gap-16 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 lg:gap-14 xl:gap-16 items-center">
           {/* Column 1: Heading & Text (Left on Desktop, 2nd on Mobile) */}
-          <div className="order-2 lg:order-1 space-y-6 sm:space-y-7">
+          <div className="order-2 lg:order-1 space-y-5 sm:space-y-6 lg:space-y-7">
             {/* Eyebrow Label: THE LAMSTONE DIFFERENCE on one line in gold with 0.28em wide tracking */}
             <div
               className={`flex items-center gap-2.5 sm:gap-3 transition-all duration-500 ease-out will-change-transform motion-reduce:transition-none motion-reduce:transform-none ${
-                isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-3"
+                isInView ? "opacity-100 translate-y-0" : "opacity-100 translate-y-0 lg:opacity-0 lg:translate-y-3"
               }`}
             >
               <span className="h-[1px] w-6 sm:w-10 bg-[#B8934A]/40 shrink-0" />
-              <span className="text-[11px] sm:text-xs uppercase tracking-[0.28em] font-sans font-semibold text-[#B8934A] whitespace-nowrap">
+              <span className="text-[10.5px] sm:text-xs uppercase tracking-[0.2em] sm:tracking-[0.28em] font-sans font-semibold text-[#B8934A] whitespace-normal sm:whitespace-nowrap">
                 {data.eyebrow_label}
               </span>
               <span className="h-[1px] w-6 sm:w-10 bg-[#B8934A]/40 shrink-0" />
@@ -195,11 +203,11 @@ export default function AboutWhyLamstoneSection() {
             {/* Heading: +10% size, italic gold "Lamstone", navy "Why" and "?", tight -0.01em tracking, line-height 1.12 */}
             <div
               className={`space-y-3 transition-all duration-700 ease-out will-change-transform motion-reduce:transition-none motion-reduce:transform-none ${
-                isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
+                isInView ? "opacity-100 translate-y-0" : "opacity-100 translate-y-0 lg:opacity-0 lg:translate-y-4"
               }`}
               style={{ transitionDelay: "100ms" }}
             >
-              <h2 className="font-serif text-[38px] sm:text-[46px] lg:text-[52px] xl:text-[58px] font-bold text-[#0F2A4A] tracking-[-0.01em] leading-[1.12]">
+              <h2 className="font-serif text-[34px] sm:text-[46px] lg:text-[52px] xl:text-[58px] font-bold text-[#0F2A4A] tracking-[-0.01em] leading-[1.12]">
                 {renderWhyHeading(data.heading)}
               </h2>
 
@@ -213,7 +221,7 @@ export default function AboutWhyLamstoneSection() {
             {/* Description: navy-grey, line-height 1.75, max-width ~460px */}
             <div
               className={`transition-all duration-700 ease-out will-change-transform motion-reduce:transition-none motion-reduce:transform-none ${
-                isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
+                isInView ? "opacity-100 translate-y-0" : "opacity-100 translate-y-0 lg:opacity-0 lg:translate-y-4"
               }`}
               style={{ transitionDelay: "200ms" }}
             >
@@ -224,8 +232,8 @@ export default function AboutWhyLamstoneSection() {
 
             {/* Button: spacing above button and before divider */}
             <div
-              className={`pt-3 sm:pt-4 transition-all duration-700 ease-out will-change-transform motion-reduce:transition-none motion-reduce:transform-none ${
-                isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
+              className={`pt-2 sm:pt-4 transition-all duration-700 ease-out will-change-transform motion-reduce:transition-none motion-reduce:transform-none ${
+                isInView ? "opacity-100 translate-y-0" : "opacity-100 translate-y-0 lg:opacity-0 lg:translate-y-4"
               }`}
               style={{ transitionDelay: "300ms" }}
             >
@@ -239,13 +247,13 @@ export default function AboutWhyLamstoneSection() {
             </div>
           </div>
 
-          {/* Column 2: Circular Photo (Centre on Desktop, 1st on Mobile, increased by ~10%) */}
-          <div className="order-1 lg:order-2 flex justify-center items-center py-4 lg:py-0 select-none">
-            <div className="relative w-[310px] h-[310px] sm:w-[365px] sm:h-[365px] lg:w-[390px] lg:h-[390px] xl:w-[410px] xl:h-[410px] flex items-center justify-center">
+          {/* Column 2: Circular Photo (Centre on Desktop, 1st on Mobile) */}
+          <div className="order-1 lg:order-2 flex justify-center items-center py-2 lg:py-0 select-none">
+            <div className="relative w-[240px] h-[240px] sm:w-[340px] sm:h-[340px] lg:w-[390px] lg:h-[390px] xl:w-[410px] xl:h-[410px] flex items-center justify-center">
               {/* Solid champagne circle behind photo (#F3E6D3), offset about 20px down and to the left */}
               <div
-                className={`absolute inset-0 -translate-x-[20px] translate-y-[20px] rounded-full bg-[#F3E6D3] pointer-events-none z-0 transition-all duration-1000 ease-out will-change-transform motion-reduce:transition-none motion-reduce:transform-none ${
-                  isInView ? "opacity-100 scale-100" : "opacity-0 scale-[1.04]"
+                className={`absolute inset-0 -translate-x-[12px] translate-y-[12px] sm:-translate-x-[20px] sm:translate-y-[20px] rounded-full bg-[#F3E6D3] pointer-events-none z-0 transition-all duration-1000 ease-out will-change-transform motion-reduce:transition-none motion-reduce:transform-none ${
+                  isInView ? "opacity-100 scale-100" : "opacity-100 scale-100 lg:opacity-0 lg:scale-[1.04]"
                 }`}
                 aria-hidden="true"
               />
@@ -253,7 +261,7 @@ export default function AboutWhyLamstoneSection() {
               {/* Thin gold ring (1.5px, #B8934A at ~70%) around photo with 10px gap */}
               <div
                 className={`absolute -inset-[10px] rounded-full border-[1.5px] border-[#B8934A]/70 pointer-events-none z-10 transition-opacity duration-1000 ease-out motion-reduce:transition-none ${
-                  isInView ? "opacity-100" : "opacity-0"
+                  isInView ? "opacity-100" : "opacity-100 lg:opacity-0"
                 }`}
                 aria-hidden="true"
               >
@@ -277,7 +285,7 @@ export default function AboutWhyLamstoneSection() {
               {/* Circular Photo Container: strengthened shadow, 4px white border */}
               <div
                 className={`relative w-full h-full rounded-full overflow-hidden shadow-[0_28px_56px_rgba(15,42,74,0.22),0_8px_20px_rgba(15,42,74,0.08)] border-4 border-white bg-[#F3E6D3] z-10 transition-all duration-1000 ease-out will-change-transform motion-reduce:transition-none motion-reduce:transform-none ${
-                  isInView ? "scale-100 opacity-100" : "scale-[1.04] opacity-0"
+                  isInView ? "scale-100 opacity-100" : "scale-100 opacity-100 lg:scale-[1.04] lg:opacity-0"
                 }`}
               >
                 <Image
@@ -286,7 +294,7 @@ export default function AboutWhyLamstoneSection() {
                   fill
                   priority
                   unoptimized
-                  sizes="(max-width: 640px) 310px, (max-width: 1024px) 365px, 410px"
+                  sizes="(max-width: 640px) 240px, (max-width: 1024px) 340px, 410px"
                   className="object-cover object-center"
                   style={{
                     filter: "saturate(0.96) contrast(1.04) sepia(0.04)",
@@ -299,8 +307,8 @@ export default function AboutWhyLamstoneSection() {
 
         {/* Full-width gold hairline divider with delicate centered diamond */}
         <div
-          className={`w-full flex items-center justify-center gap-3 mt-14 sm:mt-16 mb-9 sm:mb-11 transition-all duration-700 ease-out will-change-transform motion-reduce:transition-none motion-reduce:transform-none ${
-            isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-3"
+          className={`w-full flex items-center justify-center gap-3 mt-8 sm:mt-10 lg:mt-16 mb-6 sm:mb-8 lg:mb-11 transition-all duration-700 ease-out will-change-transform motion-reduce:transition-none motion-reduce:transform-none ${
+            isInView ? "opacity-100 translate-y-0" : "opacity-100 translate-y-0 lg:opacity-0 lg:translate-y-3"
           }`}
           style={{ transitionDelay: "260ms" }}
           aria-hidden="true"
@@ -321,10 +329,10 @@ export default function AboutWhyLamstoneSection() {
                   key={pt.title}
                   style={{ transitionDelay: `${250 + idx * 90}ms` }}
                   className={`h-full flex flex-col transition-all duration-700 ease-out will-change-transform motion-reduce:transition-none motion-reduce:transform-none ${
-                    isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
+                    isInView ? "opacity-100 translate-y-0" : "opacity-100 translate-y-0 lg:opacity-0 lg:translate-y-6"
                   }`}
                 >
-                  <div className="group relative flex items-center gap-3.5 sm:gap-4 px-5 sm:px-5 lg:px-4 xl:px-5 py-4 sm:py-5 min-h-[102px] sm:min-h-[106px] h-full rounded-2xl sm:rounded-[26px] bg-gradient-to-b from-[#FFFEFB] to-[#FBF6EC] border border-[#B8934A]/35 shadow-[0_2px_4px_rgba(15,42,74,0.04),0_16px_32px_rgba(15,42,74,0.10)] hover:shadow-[0_4px_14px_rgba(15,42,74,0.08),0_22px_44px_rgba(184,147,74,0.18)] hover:border-[#B8934A]/80 hover:-translate-y-1 transition-all duration-300 ease-out cursor-default overflow-hidden">
+                  <div className="group relative flex items-center gap-3.5 sm:gap-4 px-4 sm:px-5 lg:px-4 xl:px-5 py-4 sm:py-5 min-h-0 lg:min-h-[106px] h-full rounded-2xl sm:rounded-[26px] bg-gradient-to-b from-[#FFFEFB] to-[#FBF6EC] border border-[#B8934A]/35 shadow-[0_2px_4px_rgba(15,42,74,0.04),0_16px_32px_rgba(15,42,74,0.10)] hover:shadow-[0_4px_14px_rgba(15,42,74,0.08),0_22px_44px_rgba(184,147,74,0.18)] hover:border-[#B8934A]/80 hover:-translate-y-1 transition-all duration-300 ease-out cursor-default overflow-hidden">
                     {/* Small gold top accent bar (matching cards elsewhere on the site) */}
                     <div
                       className="absolute top-0 left-1/2 -translate-x-1/2 w-12 sm:w-14 h-[2px] bg-[#B8934A]/80 group-hover:bg-[#B8934A] group-hover:w-16 transition-all duration-300 rounded-b-sm"

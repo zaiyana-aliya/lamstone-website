@@ -244,7 +244,7 @@ export default function ContactPage() {
         imageAlt="Clean modern healthcare corporate office with light and plants"
         theme="navy"
         eyebrowTheme="red"
-        heightClassName="min-h-[65vh]"
+        heightClassName="py-8 sm:py-10 lg:py-0 lg:min-h-[65vh]"
       >
         <CTAButton href={hero.primary_cta_url || "#contact-form"} variant="theme-solid">
           {hero.primary_cta_label || "Send a Message"}
@@ -252,11 +252,11 @@ export default function ContactPage() {
       </HeroBanner>
 
       {/* 2. Contact Layout */}
-      <section id="contact-form" className="bg-transparent py-24 sm:py-32 scroll-mt-24">
-        <div className="mx-auto max-w-7xl w-full px-6 sm:px-8 lg:px-12">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
+      <section id="contact-form" className="bg-transparent py-8 sm:py-10 lg:py-32 scroll-mt-24">
+        <div className="mx-auto max-w-7xl w-full px-4 sm:px-8 lg:px-12">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-10 lg:gap-16">
             {/* Left: Address Info */}
-            <div className="lg:col-span-4 space-y-8">
+            <div className="lg:col-span-4 space-y-5 sm:space-y-6 lg:space-y-8">
               <MotionReveal delay={100} direction="right">
                 <div className="space-y-3">
                   <div className="flex items-center gap-3">
@@ -304,7 +304,7 @@ export default function ContactPage() {
               {/* Repeatable Office Location Cards */}
               {offices.map((addr, i) => (
                 <MotionReveal key={addr.id || i} delay={200 + i * 160} direction="right">
-                  <div className="group relative overflow-hidden rounded-2xl border border-[var(--border)] border-t-4 border-t-[var(--accent)] bg-[var(--surface)] p-6 sm:p-8 shadow-xs hover:shadow-md hover:border-[var(--accent)]/40 transition-all duration-300">
+                  <div className="group relative overflow-hidden rounded-2xl border border-[var(--border)] border-t-4 border-t-[var(--accent)] bg-[var(--surface)] p-5 sm:p-8 shadow-xs hover:shadow-md hover:border-[var(--accent)]/40 transition-all duration-300">
                     <span className="text-xs uppercase tracking-wider font-bold text-[var(--accent-text)]">
                       {addr.label}
                     </span>
@@ -349,7 +349,7 @@ export default function ContactPage() {
             {/* Right: Contact Form (Unmodified Submission Logic) */}
             <div className="lg:col-span-8">
               <MotionReveal delay={100} direction="left">
-                <div className="relative overflow-hidden rounded-2xl border border-[var(--border)] border-t-4 border-t-[var(--accent)] bg-[var(--surface)] p-8 sm:p-10 shadow-[0_4px_24px_-6px_var(--shadow-color)]">
+                <div className="relative overflow-hidden rounded-2xl border border-[var(--border)] border-t-4 border-t-[var(--accent)] bg-[var(--surface)] p-5 sm:p-8 lg:p-10 shadow-[0_4px_24px_-6px_var(--shadow-color)]">
                   {submitted ? (
                     <div className="flex flex-col items-center justify-center py-20 text-center gap-6">
                       <CheckCircle2 className="h-16 w-16 text-[var(--accent)]" />

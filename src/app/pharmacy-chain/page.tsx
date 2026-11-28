@@ -125,7 +125,7 @@ function PharmaPartnerCard({ brand }: { brand: PharmaPartner }) {
   return (
     <div className="group flex flex-col items-center w-full text-center cursor-default">
       {/* Logo Area: Fixed height for identical baseline alignment across all logos */}
-      <div className="w-full h-[58px] sm:h-[64px] flex items-center justify-center">
+      <div className="w-full h-[52px] lg:h-[64px] flex items-center justify-center">
         {brand.logo && !imgError ? (
           <Image
             src={brand.logo}
@@ -144,7 +144,7 @@ function PharmaPartnerCard({ brand }: { brand: PharmaPartner }) {
       </div>
 
       {/* Brand Name: Small serif font, centred under logo, dark navy, top-aligned */}
-      <div className="w-full mt-3 sm:mt-3.5 h-[36px] flex items-start justify-center px-1">
+      <div className="w-full mt-2 lg:mt-3.5 h-auto lg:h-[36px] flex items-start justify-center px-1">
         <span className="font-serif text-[12.5px] sm:text-[13px] font-semibold tracking-tight text-[#0F2A4A] leading-[1.3] text-center line-clamp-2">
           {brand.name}
         </span>
@@ -644,7 +644,7 @@ export default function PharmacyChainPage() {
   return (
     <div data-theme="pharmacy" className="flex flex-col w-full bg-[var(--bg)] text-[var(--body)]">
       {/* 1. Dynamic Pharmacy Chain Hero — Elevated Premium Editorial */}
-      <section className="relative w-full overflow-hidden bg-[#F1E2CC] min-h-[560px] lg:h-[calc(100vh-76px)] lg:min-h-0 lg:max-h-[calc(100vh-76px)] flex items-center">
+      <section className="relative w-full overflow-hidden bg-[#F1E2CC] min-h-0 lg:h-[calc(100vh-76px)] lg:min-h-0 lg:max-h-[calc(100vh-76px)] flex items-center">
         {/* Background Photo with Multi-Stop Mask & Warm Grade */}
         <div
           className="absolute inset-y-0 right-0 w-full lg:w-[65%] xl:w-[62%] 2xl:w-[58%] z-0 select-none overflow-hidden"
@@ -691,7 +691,7 @@ export default function PharmacyChainPage() {
         />
 
         {/* Content Column with Refined Spacing for 100vh Viewport */}
-        <div className="relative z-10 w-full pl-6 sm:pl-8 lg:pl-10 xl:pl-14 pr-6 sm:pr-8 lg:pr-12 py-10 sm:py-14 lg:py-0 h-full flex flex-col justify-center">
+        <div className="relative z-10 w-full px-4 sm:px-8 lg:pl-10 lg:pr-12 xl:pl-14 py-8 sm:py-10 lg:py-0 h-full flex flex-col justify-center">
           <div className="max-w-md lg:max-w-[580px] xl:max-w-[640px] space-y-3.5 sm:space-y-4 lg:space-y-2.5 xl:space-y-3.5 my-auto">
             {/* 1. Tracked-Caps Eyebrow Line */}
             <MotionReveal delay={0} direction="up">
@@ -762,7 +762,7 @@ export default function PharmacyChainPage() {
 
             {/* 5. Stats bar: 3 Individual Icon Badges + Crisp White Pill Card */}
             <MotionReveal delay={300} direction="up" className="pt-2 sm:pt-2.5 select-none w-full lg:w-max max-w-[880px]">
-              <div className="w-full rounded-full border border-[rgba(184,147,74,0.30)] bg-white px-6 sm:px-7 py-3 sm:py-3.5 shadow-[0_1px_2px_rgba(15,42,74,0.04),0_12px_32px_-12px_rgba(15,42,74,0.14)]">
+              <div className="w-full rounded-2xl sm:rounded-full border border-[rgba(184,147,74,0.30)] bg-white px-5 sm:px-7 py-3 sm:py-3.5 shadow-[0_1px_2px_rgba(15,42,74,0.04),0_12px_32px_-12px_rgba(15,42,74,0.14)]">
                 {/* Desktop 3-column layout with individual icon badges & visible dividers */}
                 <div className="hidden sm:flex sm:items-center sm:gap-6 md:gap-7 lg:gap-8">
                   {/* Stat 1: 500+ Pharmacies (Target) */}
@@ -879,7 +879,7 @@ export default function PharmacyChainPage() {
       {/* 2. Dynamic Strategic Vision Overview ("Statewide Integration") */}
       <section
         ref={redefiningSectionRef}
-        className="relative bg-[#EAEFF5] py-20 sm:py-28 border-t border-[#0F2A4A]/10 border-b border-[#0F2A4A]/10 overflow-hidden"
+        className="relative bg-[#EAEFF5] py-8 sm:py-10 lg:py-28 border-t border-[#0F2A4A]/10 border-b border-[#0F2A4A]/10 overflow-hidden"
       >
         {/* Seamless Healthcare Line-Icon Pattern at very low opacity */}
         <HealthcarePatternOverlay opacity={0.035} />
@@ -928,10 +928,10 @@ export default function PharmacyChainPage() {
           </div>
         </div>
 
-        <div className="relative z-10 mx-auto max-w-7xl w-full px-6 sm:px-8 lg:px-12">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
+        <div className="relative z-10 mx-auto max-w-7xl w-full px-4 sm:px-8 lg:px-12">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 lg:gap-14 items-center">
             {/* Left Column: Narrative Copy & 3 Equal Feature Cards */}
-            <div className="lg:col-span-7 xl:col-span-7 space-y-6 sm:space-y-7">
+            <div className="lg:col-span-7 xl:col-span-7 space-y-5 sm:space-y-6 lg:space-y-7">
               {/* Eyebrow with thin gold lines on both sides */}
               <MotionReveal delay={60} direction="up">
                 <div className="flex items-center gap-2.5 sm:gap-3">
@@ -973,7 +973,7 @@ export default function PharmacyChainPage() {
                       direction="up"
                       className="h-full flex flex-col"
                     >
-                      <div className="group relative overflow-hidden rounded-[20px] sm:rounded-[24px] border border-[rgba(184,147,74,0.30)] hover:border-[rgba(184,147,74,0.70)] bg-white p-7 sm:p-8 shadow-[0_1px_2px_rgba(15,42,74,0.05),0_12px_32px_-12px_rgba(15,42,74,0.15)] hover:shadow-[0_4px_8px_rgba(15,42,74,0.06),0_20px_40px_-12px_rgba(15,42,74,0.20)] hover:-translate-y-1.5 transition-all duration-300 ease-out h-full flex flex-col justify-between">
+                      <div className="group relative overflow-hidden rounded-[20px] sm:rounded-[24px] border border-[rgba(184,147,74,0.30)] hover:border-[rgba(184,147,74,0.70)] bg-white p-5 sm:p-8 shadow-[0_1px_2px_rgba(15,42,74,0.05),0_12px_32px_-12px_rgba(15,42,74,0.15)] hover:shadow-[0_4px_8px_rgba(15,42,74,0.06),0_20px_40px_-12px_rgba(15,42,74,0.20)] hover:-translate-y-1.5 transition-all duration-300 ease-out h-full flex flex-col justify-between">
                         {/* Top Gold Accent Bar */}
                         <div className="absolute top-0 left-0 w-12 group-hover:w-full h-[3px] bg-[#B8934A] rounded-full transition-all duration-300 ease-out z-10" />
 
@@ -999,15 +999,9 @@ export default function PharmacyChainPage() {
             </div>
 
             {/* Mobile/Tablet Fallback Photo */}
-            <div className="block lg:hidden lg:col-span-5 w-full pt-4 sm:pt-6">
+            <div className="block lg:hidden lg:col-span-5 w-full pt-2 sm:pt-4">
               <div
                 className="relative w-full aspect-[16/10] sm:aspect-[16/9] overflow-hidden rounded-2xl"
-                style={{
-                  WebkitMaskImage:
-                    "linear-gradient(to bottom, #000 0%, #000 70%, transparent 100%)",
-                  maskImage:
-                    "linear-gradient(to bottom, #000 0%, #000 70%, transparent 100%)",
-                }}
               >
                 <div
                   className={`relative h-full w-full transition-transform duration-[1200ms] ease-out motion-reduce:transition-none motion-reduce:transform-none ${
@@ -1040,11 +1034,11 @@ export default function PharmacyChainPage() {
       </section>
 
       {/* 3. Product Categories */}
-      <section className="relative overflow-hidden bg-[#B31942] py-24 sm:py-28 lg:py-32">
+      <section className="relative overflow-hidden bg-[#B31942] py-8 sm:py-10 lg:py-32">
         {/* Seamless Healthcare Line-Icon Pattern in white */}
         <HealthcarePatternOverlay variant="white" opacity={0.075} />
 
-        <div className="relative z-10 mx-auto max-w-7xl w-full px-6 sm:px-8 lg:px-12 space-y-12 sm:space-y-16">
+        <div className="relative z-10 mx-auto max-w-7xl w-full px-4 sm:px-8 lg:px-12 space-y-6 sm:space-y-10 lg:space-y-16">
           <MotionReveal direction="up">
             <div className="max-w-2xl space-y-3">
               <div className="flex items-center gap-2.5 sm:gap-3">
@@ -1068,7 +1062,7 @@ export default function PharmacyChainPage() {
             </div>
           </MotionReveal>
 
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4.5 sm:gap-6 items-stretch">
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3.5 sm:gap-6 items-stretch">
             {categories.map((category, idx) => {
               const Icon = category.icon;
               return (
@@ -1078,7 +1072,7 @@ export default function PharmacyChainPage() {
                   direction="up"
                   className={`h-full flex flex-col ${idx === 4 ? "col-span-2 sm:col-span-1" : "col-span-1"}`}
                 >
-                  <div className="group relative overflow-hidden rounded-[20px] sm:rounded-[24px] border border-[rgba(184,147,74,0.30)] hover:border-[rgba(184,147,74,0.70)] bg-white p-6 sm:p-7 shadow-[0_1px_2px_rgba(15,42,74,0.05),0_12px_32px_-12px_rgba(15,42,74,0.18)] hover:shadow-[0_4px_8px_rgba(15,42,74,0.06),0_20px_40px_-12px_rgba(15,42,74,0.22)] hover:-translate-y-1.5 transition-all duration-300 ease-out h-full flex flex-col justify-between">
+                  <div className="group relative overflow-hidden rounded-[20px] sm:rounded-[24px] border border-[rgba(184,147,74,0.30)] hover:border-[rgba(184,147,74,0.70)] bg-white p-4 sm:p-6 lg:p-7 shadow-[0_1px_2px_rgba(15,42,74,0.05),0_12px_32px_-12px_rgba(15,42,74,0.18)] hover:shadow-[0_4px_8px_rgba(15,42,74,0.06),0_20px_40px_-12px_rgba(15,42,74,0.22)] hover:-translate-y-1.5 transition-all duration-300 ease-out h-full flex flex-col justify-between">
                     <div className="absolute top-0 left-0 w-12 group-hover:w-full h-[3px] bg-[#B8934A] rounded-full transition-all duration-300 ease-out z-10" />
                     <div>
                       <div className="relative flex h-12 w-12 items-center justify-center rounded-full bg-[#0F2A4A] text-[#B8934A] ring-1 ring-[#B8934A]/40 ring-offset-2 ring-offset-white shadow-[0_4px_12px_rgba(15,42,74,0.22)] group-hover:scale-105 transition-all duration-300 shrink-0 mb-4">
@@ -1100,11 +1094,11 @@ export default function PharmacyChainPage() {
       </section>
 
       {/* 4. Pharmaceutical Partners */}
-      <section className="relative overflow-hidden bg-[#FBF7F0] pt-24 sm:pt-28 lg:pt-32 pb-20 border-t border-[#0F2A4A]/10 border-b border-[#0F2A4A]/10">
+      <section className="relative overflow-hidden bg-[#FBF7F0] py-8 sm:py-10 lg:pt-32 lg:pb-20 border-t border-[#0F2A4A]/10 border-b border-[#0F2A4A]/10">
         {/* Hexagon Honeycomb Network Overlay with visible line pattern */}
         <HexNetworkOverlay opacity={0.20} />
 
-        <div className="relative z-10 mx-auto max-w-7xl w-full px-6 sm:px-8 lg:px-12 space-y-14 sm:space-y-18">
+        <div className="relative z-10 mx-auto max-w-7xl w-full px-4 sm:px-8 lg:px-12 space-y-6 lg:space-y-18">
           <MotionReveal direction="up">
             <div className="text-center max-w-3xl mx-auto space-y-3.5">
               <div className="flex items-center justify-center gap-2.5 sm:gap-3">
@@ -1132,8 +1126,8 @@ export default function PharmacyChainPage() {
           </MotionReveal>
 
           {/* Luxury Showcase Pavilion Frame - Solid White Card on Coloured Band */}
-          <div className="relative rounded-[28px] sm:rounded-[36px] p-6 sm:p-10 lg:p-12 bg-white border border-[rgba(184,147,74,0.35)] shadow-[0_1px_2px_rgba(15,42,74,0.04),0_16px_48px_-12px_rgba(15,42,74,0.10)]">
-            <div className="flex flex-wrap justify-center gap-x-4 sm:gap-x-6 gap-y-10 sm:gap-y-12 lg:gap-y-14">
+          <div className="relative rounded-[28px] sm:rounded-[36px] p-4 sm:p-5 lg:p-12 bg-white border border-[rgba(184,147,74,0.35)] shadow-[0_1px_2px_rgba(15,42,74,0.04),0_16px_48px_-12px_rgba(15,42,74,0.10)]">
+            <div className="flex flex-wrap justify-center gap-x-4 sm:gap-x-6 gap-y-5 sm:gap-y-8 lg:gap-y-14">
               {partners.map((brand, i) => (
                 <MotionReveal
                   key={brand.name}
@@ -1150,8 +1144,8 @@ export default function PharmacyChainPage() {
       </section>
 
       {/* Full-Width Solid Navy Band: Statewide Network */}
-      <section className="relative overflow-hidden bg-[#173A6B] py-16 sm:py-20 lg:py-28 border-t border-[#0F2A4A]/20 border-b border-[#0F2A4A]/20 select-none">
-        <div className="relative z-10 mx-auto max-w-5xl w-full px-6 sm:px-8 lg:px-12 text-center">
+      <section className="relative overflow-hidden bg-[#173A6B] py-8 sm:py-10 lg:py-28 border-t border-[#0F2A4A]/20 border-b border-[#0F2A4A]/20 select-none">
+        <div className="relative z-10 mx-auto max-w-5xl w-full px-4 sm:px-8 lg:px-12 text-center">
           <MotionReveal direction="up">
             <div className="space-y-4 sm:space-y-5 text-center">
               <div className="flex items-center justify-center gap-3">
@@ -1174,8 +1168,8 @@ export default function PharmacyChainPage() {
       </section>
 
       {/* 5. Dynamic Modern Community Dispensaries Storefront Banner */}
-      <section className="relative overflow-hidden bg-[#EAEFF5] py-24 sm:py-28 lg:py-32 border-t border-[#0F2A4A]/10 border-b border-[#0F2A4A]/10">
-        <div className="mx-auto max-w-7xl w-full px-6 sm:px-8 lg:px-12 space-y-10 sm:space-y-12">
+      <section className="relative overflow-hidden bg-[#EAEFF5] py-8 sm:py-10 lg:py-32 border-t border-[#0F2A4A]/10 border-b border-[#0F2A4A]/10">
+        <div className="mx-auto max-w-7xl w-full px-4 sm:px-8 lg:px-12 space-y-6 sm:space-y-8 lg:space-y-12">
           <MotionReveal direction="up">
             <div className="max-w-2xl space-y-3">
               <div className="flex items-center gap-2.5 sm:gap-3">
@@ -1227,7 +1221,7 @@ export default function PharmacyChainPage() {
                   </div>
 
                   {/* Right Column: Info Panel (44% desktop width) - NAVY card with white text and gold accents */}
-                  <div className="relative w-full lg:w-[44%] flex flex-col justify-between p-8 sm:p-10 lg:p-12 bg-gradient-to-br from-[#0F2A4A] via-[#173A6B] to-[#0F2A4A] text-white z-10 space-y-7 lg:space-y-0">
+                  <div className="relative w-full lg:w-[44%] flex flex-col justify-between p-5 sm:p-6 lg:p-12 bg-gradient-to-br from-[#0F2A4A] via-[#173A6B] to-[#0F2A4A] text-white z-10 space-y-5 lg:space-y-0">
                     {/* Top: Gold Pill Badge */}
                     <div>
                       <span className="inline-flex items-center gap-1.5 rounded-full bg-[#B8934A]/15 border border-[#B8934A]/35 px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-[#B8934A] shadow-xs">
@@ -1279,8 +1273,8 @@ export default function PharmacyChainPage() {
       </section>
 
       {/* 6. Pharmacy Locations Directory */}
-      <section id="locations" className="relative overflow-hidden bg-[#173A6B] text-white py-24 sm:py-32 scroll-mt-24 border-t border-[#0F2A4A]/20">
-        <div className="mx-auto max-w-7xl w-full px-6 sm:px-8 lg:px-12 space-y-12 sm:space-y-14">
+      <section id="locations" className="relative overflow-hidden bg-[#173A6B] text-white py-8 sm:py-10 lg:py-32 scroll-mt-24 border-t border-[#0F2A4A]/20">
+        <div className="mx-auto max-w-7xl w-full px-4 sm:px-8 lg:px-12 space-y-6 sm:space-y-10 lg:space-y-14">
           <MotionReveal direction="up">
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
               <div className="space-y-3">
@@ -1373,13 +1367,12 @@ export default function PharmacyChainPage() {
           </div>
 
           {/* Directory Table View (Toggleable) */}
+          {showTableView && (
           <div
             id="pharmacy-directory-table"
             role="region"
             aria-label="Pharmacy directory table"
-            className={`overflow-hidden transition-all duration-500 ease-in-out ${
-              showTableView ? "max-h-[2000px] opacity-100 mt-8" : "max-h-0 opacity-0 mt-0 pointer-events-none"
-            }`}
+            className="overflow-hidden transition-all duration-500 ease-in-out block opacity-100 mt-6 sm:mt-8"
           >
             <div className="rounded-2xl border border-[#B8934A]/30 bg-white shadow-xl overflow-hidden">
               <div className="px-6 py-4 border-b border-[#0F2A4A]/10 bg-[#FBF7F0] flex items-center justify-between">
@@ -1395,7 +1388,7 @@ export default function PharmacyChainPage() {
                       <th scope="col" className="py-3 px-6 font-semibold">Store Name</th>
                       <th scope="col" className="py-3 px-6 font-semibold">Locality / Area</th>
                       <th scope="col" className="py-3 px-6 font-semibold">District</th>
-                      <th scope="col" className="py-3 px-6 font-semibold text-right">Status</th>
+                      <th scope="col" className="py-3 px-6 text-right font-semibold">Status</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-[#0F2A4A]/10">
@@ -1416,16 +1409,17 @@ export default function PharmacyChainPage() {
               </div>
             </div>
           </div>
+          )}
         </div>
       </section>
 
       {/* 7. Dynamic Partnership Callout */}
-      <section className="relative overflow-hidden bg-[#F1E2CC] py-24 sm:py-32 border-t border-[#0F2A4A]/10 text-center">
+      <section className="relative overflow-hidden bg-[#F1E2CC] py-8 sm:py-10 lg:py-32 border-t border-[#0F2A4A]/10 text-center">
         {/* Subtle gold top and bottom hairlines */}
         <div className="absolute top-0 inset-x-0 h-[1px] bg-[rgba(184,147,74,0.40)] pointer-events-none" aria-hidden="true" />
         <div className="absolute bottom-0 inset-x-0 h-[1px] bg-[rgba(184,147,74,0.40)] pointer-events-none" aria-hidden="true" />
 
-        <div className="mx-auto max-w-7xl w-full px-6 sm:px-8 lg:px-12">
+        <div className="mx-auto max-w-7xl w-full px-4 sm:px-8 lg:px-12">
           <div className="mx-auto max-w-3xl space-y-6">
             <MotionReveal direction="up">
               <div className="flex items-center justify-center gap-2.5 sm:gap-3 mb-3">

@@ -91,11 +91,11 @@ export default function AboutVisionMissionSection() {
     "Our vision defines where we are headed, while our mission anchors every step of how we get there.";
 
   return (
-    <section className="relative overflow-hidden py-28 sm:py-32 lg:py-36 bg-[var(--brand-red,#B31942)]">
+    <section className="relative overflow-hidden py-8 sm:py-10 lg:py-36 bg-[var(--brand-red,#B31942)]">
       {/* Seamless Healthcare Line-Icon Pattern in white at ~7.5% opacity */}
       <HealthcarePatternOverlay variant="white" opacity={0.075} />
 
-      <div className="relative z-10 mx-auto max-w-6xl w-full px-6 sm:px-8 lg:px-12 space-y-14 sm:space-y-18">
+      <div className="relative z-10 mx-auto max-w-6xl w-full px-4 sm:px-8 lg:px-12 space-y-6 sm:space-y-10 lg:space-y-18">
         {/* Centered Eyebrow & Section Header */}
         <MotionReveal direction="up">
           <div className="text-center max-w-2xl mx-auto space-y-3.5">
@@ -128,10 +128,10 @@ export default function AboutVisionMissionSection() {
         </MotionReveal>
 
         {/* 2 Dual Cards: White Vision card, Warm Ivory Mission card */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10 items-stretch pt-2">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-7 lg:gap-10 items-stretch pt-1 sm:pt-2">
           {/* Card 1: Our Vision (White) */}
           <MotionReveal delay={100} direction="up" className="h-full flex flex-col">
-            <div className="group relative flex flex-col justify-between h-full rounded-[22px] border border-[rgba(240,217,160,0.6)] bg-white p-8 sm:p-10 shadow-[0_18px_40px_rgba(0,0,0,0.22)] hover:shadow-[0_22px_48px_rgba(0,0,0,0.28)] hover:-translate-y-1 transition-all duration-300 overflow-hidden">
+            <div className="group relative flex flex-col justify-between h-full rounded-[22px] border border-[rgba(240,217,160,0.6)] bg-white p-5 sm:p-8 lg:p-10 shadow-[0_18px_40px_rgba(0,0,0,0.22)] hover:shadow-[0_22px_48px_rgba(0,0,0,0.28)] hover:-translate-y-1 transition-all duration-300 overflow-hidden">
               {/* Faint Botanical Leaf Watermark in the corner */}
               <div className="pointer-events-none select-none absolute -bottom-6 -right-6 hidden sm:block">
                 <BotanicalLeafWatermark opacity={0.08} width={160} height={200} color="#B8934A" />
@@ -165,7 +165,7 @@ export default function AboutVisionMissionSection() {
 
           {/* Card 2: Our Mission (Ivory #FFFDF9) */}
           <MotionReveal delay={200} direction="up" className="h-full flex flex-col">
-            <div className="group relative flex flex-col justify-between h-full rounded-[22px] border border-[rgba(240,217,160,0.6)] bg-[#FFFDF9] p-8 sm:p-10 shadow-[0_18px_40px_rgba(0,0,0,0.22)] hover:shadow-[0_22px_48px_rgba(0,0,0,0.28)] hover:-translate-y-1 transition-all duration-300 overflow-hidden">
+            <div className="group relative flex flex-col justify-between h-full rounded-[22px] border border-[rgba(240,217,160,0.6)] bg-[#FFFDF9] p-5 sm:p-8 lg:p-10 shadow-[0_18px_40px_rgba(0,0,0,0.22)] hover:shadow-[0_22px_48px_rgba(0,0,0,0.28)] hover:-translate-y-1 transition-all duration-300 overflow-hidden">
               {/* Faint Botanical Leaf Watermark in the corner */}
               <div className="pointer-events-none select-none absolute -bottom-6 -right-6 hidden sm:block">
                 <BotanicalLeafWatermark opacity={0.08} width={160} height={200} color="#B8934A" />

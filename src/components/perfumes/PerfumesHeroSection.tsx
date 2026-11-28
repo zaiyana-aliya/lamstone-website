@@ -47,7 +47,7 @@ export default function PerfumesHeroSection({ onShopNow, onEnquire }: PerfumesHe
       ref={containerRef}
       onMouseMove={handleMouseMove}
       onMouseLeave={handleMouseLeave}
-      className="relative w-full bg-[#0A1628] text-[#FAF4EB] overflow-hidden min-h-[calc(100vh-76px)] lg:h-[calc(100vh-76px)] max-h-[920px] flex items-center justify-center py-12 lg:py-0 px-6 sm:px-10 lg:px-16 select-none"
+      className="relative w-full bg-[#0A1628] text-[#FAF4EB] overflow-hidden min-h-0 lg:h-[calc(100vh-76px)] lg:max-h-[920px] flex items-center justify-center py-8 sm:py-10 lg:py-0 px-4 sm:px-10 lg:px-16 select-none"
     >
       {/* Ambient Jewel Color Blooms (Sapphire & Amber Gold) */}
       <div
@@ -66,9 +66,9 @@ export default function PerfumesHeroSection({ onShopNow, onEnquire }: PerfumesHe
       />
 
       <div className="max-w-7xl mx-auto w-full relative z-10">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 lg:gap-12 items-center">
           {/* Left Column: Eyebrow, serif headline, attributes, copy, and CTAs */}
-          <div className="lg:col-span-7 flex flex-col items-center lg:items-start text-center lg:text-left space-y-6">
+          <div className="lg:col-span-7 flex flex-col items-center lg:items-start text-center lg:text-left space-y-4 sm:space-y-5 lg:space-y-6">
             {/* Small "Now Available" radiant gold badge */}
             <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-gradient-to-r from-[#C69A4C]/20 via-[#F0C366]/15 to-[#C69A4C]/20 border border-[#F0C366]/40 text-[#F5DE9B] text-[11px] sm:text-xs font-semibold tracking-wider uppercase shadow-[0_2px_14px_rgba(198,154,76,0.25)]">
               <span className="w-2 h-2 rounded-full bg-[#F0C366] shadow-[0_0_8px_#F0C366] animate-pulse" />
@@ -211,7 +211,7 @@ export default function PerfumesHeroSection({ onShopNow, onEnquire }: PerfumesHe
               <div className="relative w-full flex flex-col items-center -mt-1.5 z-10 select-none">
                 {/* Upper Tier: Polished Mirrored Elliptical Disc with Illuminated Gold Rim */}
                 <div
-                  className="relative w-[280px] sm:w-[320px] h-8 rounded-[100%] bg-gradient-to-r from-[#2B1B0A] via-[#483114] to-[#2B1B0A] border-t-2 border-[#F0C366] shadow-[0_0_25px_rgba(240,195,102,0.45),0_10px_25px_rgba(0,0,0,0.8)] overflow-hidden"
+                  className="relative w-[240px] sm:w-[320px] max-w-full h-8 rounded-[100%] bg-gradient-to-r from-[#2B1B0A] via-[#483114] to-[#2B1B0A] border-t-2 border-[#F0C366] shadow-[0_0_25px_rgba(240,195,102,0.45),0_10px_25px_rgba(0,0,0,0.8)] overflow-hidden"
                   aria-hidden="true"
                 >
                   {/* Top mirror radial reflection */}
@@ -222,7 +222,7 @@ export default function PerfumesHeroSection({ onShopNow, onEnquire }: PerfumesHe
 
                 {/* Lower Tier: Deep Pedestal Foundation with Warm Ambient Drop Glow */}
                 <div
-                  className="relative w-[320px] sm:w-[360px] h-6 rounded-[100%] bg-gradient-to-b from-[#1C1206] to-[#0A0704] border-t border-[#C69A4C]/40 shadow-[0_24px_50px_rgba(0,0,0,0.95)] -mt-3.5 z-0"
+                  className="relative w-[280px] sm:w-[360px] max-w-full h-6 rounded-[100%] bg-gradient-to-b from-[#1C1206] to-[#0A0704] border-t border-[#C69A4C]/40 shadow-[0_24px_50px_rgba(0,0,0,0.95)] -mt-3.5 z-0"
                   aria-hidden="true"
                 >
                   {/* Foundation bevel rim */}
@@ -231,7 +231,7 @@ export default function PerfumesHeroSection({ onShopNow, onEnquire }: PerfumesHe
 
                 {/* Ambient Warm Golden Floor Pool */}
                 <div
-                  className="w-[280px] sm:w-[340px] h-6 rounded-[100%] bg-[#F0C366]/20 blur-[15px] -mt-2 -z-10"
+                  className="w-[240px] sm:w-[340px] max-w-full h-6 rounded-[100%] bg-[#F0C366]/20 blur-[15px] -mt-2 -z-10"
                   aria-hidden="true"
                 />
               </div>

@@ -148,7 +148,7 @@ export default function PerfumesProductsSection({ onSelectProduct }: PerfumesPro
   return (
     <section
       id="collection"
-      className="relative w-full bg-[#091526] text-[#FAF4EB] py-16 sm:py-20 lg:py-24 px-6 sm:px-10 lg:px-16 overflow-hidden"
+      className="relative w-full bg-[#091526] text-[#FAF4EB] py-8 sm:py-10 lg:py-24 px-4 sm:px-10 lg:px-16 overflow-hidden"
     >
       {/* Ambient Sapphire & Amber Highlights */}
       <div
@@ -168,7 +168,7 @@ export default function PerfumesProductsSection({ onSelectProduct }: PerfumesPro
 
       <div className="max-w-6xl mx-auto w-full relative z-10">
         {/* Section Header (Inspired by MYOP Best Sellers) */}
-        <div className="text-center max-w-2xl mx-auto mb-12 sm:mb-16 space-y-2.5">
+        <div className="text-center max-w-2xl mx-auto mb-6 sm:mb-10 lg:mb-16 space-y-2.5">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#C69A4C]/15 border border-[#C69A4C]/35 text-[11px] tracking-[0.25em] text-[#F0C366] font-semibold uppercase">
             <Crown className="w-3.5 h-3.5" />
             <span>OUR BEST SELLERS · SIGNATURE FLACONS</span>
@@ -182,13 +182,13 @@ export default function PerfumesProductsSection({ onSelectProduct }: PerfumesPro
         </div>
 
         {/* 3 Core Fragrance Cards (Barkat, Mirage, Mayscent) */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6 lg:gap-8 items-stretch">
           {perfumes.map((perfume) => {
             const qty = quantities[perfume.id] || 1;
             return (
               <div
                 key={perfume.id}
-                className={`group relative flex flex-col justify-between rounded-[24px] ${perfume.cardBg} border ${perfume.borderColor} p-6 sm:p-7 shadow-[0_18px_40px_rgba(0,0,0,0.65)] hover:-translate-y-2 hover:shadow-[0_24px_50px_rgba(0,0,0,0.85)] transition-all duration-300`}
+                className={`group relative flex flex-col justify-between rounded-[24px] ${perfume.cardBg} border ${perfume.borderColor} p-5 sm:p-7 shadow-[0_18px_40px_rgba(0,0,0,0.65)] hover:-translate-y-2 hover:shadow-[0_24px_50px_rgba(0,0,0,0.85)] transition-all duration-300`}
               >
                 <div>
                   {/* Flacon standing on luxury showcase chamber */}

@@ -177,11 +177,11 @@ export default function InvestCTASection() {
   return (
     <section
       ref={sectionRef}
-      className="relative overflow-hidden bg-transparent pt-10 sm:pt-14 pb-12 sm:pb-16 border-t border-[var(--border)]"
+      className="relative overflow-hidden bg-transparent py-8 sm:py-10 lg:pt-14 lg:pb-16 border-t border-[var(--border)]"
     >
 
       {/* Main Content Container */}
-      <div className="relative mx-auto max-w-7xl w-full px-6 sm:px-8 lg:px-12 z-10">
+      <div className="relative mx-auto max-w-7xl w-full px-4 sm:px-8 lg:px-12 z-10">
         <MotionReveal direction="none">
           <div className="relative rounded-3xl border border-[var(--border)] bg-gradient-to-br from-white via-[var(--surface)] to-amber-50/20 overflow-hidden shadow-[0_12px_44px_-8px_rgba(14,34,68,0.12),0_4px_16px_-2px_rgba(198,161,91,0.16)] hover:shadow-[0_24px_56px_-10px_rgba(14,34,68,0.22),0_8px_24px_-4px_rgba(198,161,91,0.25)] hover:-translate-y-1 transition-all duration-500">
             {/* 4px Gradient Top Border (Gold to Deep Gold) matching Core Divisions */}
@@ -200,7 +200,7 @@ export default function InvestCTASection() {
               </svg>
             </div>
 
-            <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center p-8 sm:p-12 lg:p-14">
+            <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-center p-5 sm:p-8 lg:p-14">
               <div className="lg:col-span-6 xl:col-span-7 space-y-5 sm:space-y-6 text-left">
                 {/* Filled soft-gold badge with visual weight */}
                 <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gradient-to-r from-[#EED596] via-[#E2C376] to-[#D4AF37] text-[#543E08] border border-[#C6A15B]/50 shadow-[0_2px_10px_rgba(198,161,91,0.28)] text-[11px] sm:text-xs font-bold tracking-widest uppercase select-none">
@@ -247,7 +247,7 @@ export default function InvestCTASection() {
 
               {/* Skyline Photo as a proper visual with navy-to-gold gradient overlay */}
               <div className="lg:col-span-6 xl:col-span-5 w-full">
-                <div className="relative overflow-hidden rounded-2xl aspect-[4/3] sm:aspect-[16/10] lg:aspect-[4/3] min-h-[260px] sm:min-h-[300px] lg:min-h-[330px] shadow-[0_20px_40px_-12px_rgba(7,18,36,0.32)] border border-[var(--border)] group">
+                <div className="relative overflow-hidden rounded-2xl aspect-[4/3] sm:aspect-[16/10] lg:aspect-[4/3] min-h-0 lg:min-h-[330px] shadow-[0_20px_40px_-12px_rgba(7,18,36,0.32)] border border-[var(--border)] group">
                   <Image
                     src={data.image_url && !data.image_url.includes("unsplash") ? data.image_url : "/images/invest/invest-corporate-skyline-clean.jpg"}
                     alt={data.heading}

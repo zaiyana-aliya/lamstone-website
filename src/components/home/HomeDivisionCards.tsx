@@ -149,14 +149,14 @@ export default function HomeDivisionCards() {
   }, []);
 
   return (
-    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6 lg:gap-7 items-stretch">
+    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-5 lg:gap-7 items-stretch">
       {cards.map((item, i) => {
         const IconComponent = resolveIcon(item.icon);
         const normalized = (item.title || "").toLowerCase();
         const theme = CARD_THEMES[normalized] || INDEX_THEMES[i % INDEX_THEMES.length];
 
         const cardInner = (
-          <div className="group relative overflow-hidden flex items-center justify-between gap-3 px-4 py-5 sm:px-5 sm:py-6 rounded-2xl bg-white/[0.06] hover:bg-white/[0.12] border border-white/15 hover:border-white/30 shadow-[0_10px_30px_-10px_rgba(0,0,0,0.35)] hover:shadow-[0_16px_40px_-10px_rgba(0,0,0,0.5)] hover:-translate-y-1 transition-all duration-300 w-full h-full min-h-[96px] backdrop-blur-md">
+          <div className="group relative overflow-hidden flex items-center justify-between gap-3 px-4 py-4 sm:px-5 sm:py-6 rounded-2xl bg-white/[0.06] hover:bg-white/[0.12] border border-white/15 hover:border-white/30 shadow-[0_10px_30px_-10px_rgba(0,0,0,0.35)] hover:shadow-[0_16px_40px_-10px_rgba(0,0,0,0.5)] hover:-translate-y-1 transition-all duration-300 w-full h-full min-h-0 lg:min-h-[96px] backdrop-blur-md">
             {/* Top Accent: Distinct thin top border in each card's theme color */}
             <div className={`absolute top-0 left-0 right-0 h-[3.5px] ${theme.topBorder} transition-all duration-300`} />
 
@@ -167,7 +167,7 @@ export default function HomeDivisionCards() {
                 <IconComponent className="h-5 w-5 shrink-0 stroke-[2.2]" />
               </div>
               <div className="min-w-0 space-y-0.5">
-                <span className="block font-bold text-sm sm:text-[14px] xl:text-[15px] text-white leading-snug whitespace-nowrap">
+                <span className="block font-bold text-sm sm:text-[14px] xl:text-[15px] text-white leading-snug whitespace-normal sm:whitespace-nowrap">
                   {item.title}
                 </span>
                 <span className="block text-xs sm:text-[12px] xl:text-[13px] text-white/80 font-light leading-snug">

@@ -19,8 +19,8 @@ export default function CosmeticsPage() {
       <CosmeticsHeroSection />
 
       {/* 2. Multi-Brand Portfolio — 9 Recognized Global Brands */}
-      <section className="relative bg-[#B31942] py-24 sm:py-28 lg:py-32 border-t border-[#0F2A4A]/10 border-b border-[#0F2A4A]/10">
-        <div className="mx-auto max-w-7xl w-full px-6 sm:px-8 lg:px-12 space-y-12">
+      <section className="relative bg-[#B31942] py-8 sm:py-10 lg:py-32 border-t border-[#0F2A4A]/10 border-b border-[#0F2A4A]/10">
+        <div className="mx-auto max-w-7xl w-full px-4 sm:px-8 lg:px-12 space-y-6 sm:space-y-8 lg:space-y-12">
           <MotionReveal direction="up">
             <div className="text-center max-w-2xl mx-auto space-y-4">
               <div className="flex items-center justify-center gap-2.5">
@@ -52,8 +52,8 @@ export default function CosmeticsPage() {
       <CosmeticsVisualBand />
 
       {/* 4. Product Categories */}
-      <section className="relative overflow-hidden bg-[#173A6B] py-24 sm:py-28 lg:py-32 border-t border-[#0F2A4A]/20 border-b border-[#0F2A4A]/20">
-        <div className="relative z-10 mx-auto max-w-7xl w-full px-6 sm:px-8 lg:px-12 space-y-16">
+      <section className="relative overflow-hidden bg-[#173A6B] py-8 sm:py-10 lg:py-32 border-t border-[#0F2A4A]/20 border-b border-[#0F2A4A]/20">
+        <div className="relative z-10 mx-auto max-w-7xl w-full px-4 sm:px-8 lg:px-12 space-y-6 sm:space-y-10 lg:space-y-16">
           <MotionReveal direction="up">
             <div className="max-w-2xl space-y-4">
               <div className="flex items-center gap-2.5">

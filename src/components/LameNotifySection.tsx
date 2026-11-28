@@ -111,7 +111,7 @@ export default function LameNotifySection({ productName = "General" }: LameNotif
   return (
     <div id="notify" className="scroll-mt-24 w-full">
       <MotionReveal direction="up">
-        <div className="relative overflow-hidden mx-auto max-w-2xl rounded-2xl border border-[#0F2A4A]/10 bg-white p-8 sm:p-12 shadow-[0_10px_32px_-6px_rgba(15,42,74,0.08)] text-center">
+        <div className="relative overflow-hidden mx-auto max-w-2xl rounded-2xl border border-[#0F2A4A]/10 bg-white p-5 lg:p-12 shadow-[0_10px_32px_-6px_rgba(15,42,74,0.08)] text-center">
           {/* Subtle top accent line */}
           <div className="absolute top-0 inset-x-0 h-[3px] bg-[#B8934A]" />
 

@@ -231,12 +231,12 @@ export default function InvestmentOpportunitiesSection() {
     <>
       <section
         id="opportunities"
-        className="relative overflow-hidden bg-[#FBF7F0] py-20 sm:py-28 border-t border-[#0F2A4A]/10 border-b border-[#0F2A4A]/10 scroll-mt-24"
+        className="relative overflow-hidden bg-[#FBF7F0] py-8 sm:py-10 lg:py-28 border-t border-[#0F2A4A]/10 border-b border-[#0F2A4A]/10 scroll-mt-24"
       >
         {/* Faint hexagon-network line pattern */}
         <HexNetworkOverlay opacity={0.12} />
 
-        <div className="relative z-10 mx-auto max-w-7xl w-full px-6 sm:px-8 lg:px-12 space-y-12 sm:space-y-16">
+        <div className="relative z-10 mx-auto max-w-7xl w-full px-4 sm:px-8 lg:px-12 space-y-6 sm:space-y-10 lg:space-y-16">
           {/* Section Header */}
           <MotionReveal direction="up">
             <div className="text-center max-w-3xl mx-auto space-y-3.5">
@@ -265,7 +265,7 @@ export default function InvestmentOpportunitiesSection() {
           </MotionReveal>
 
           {/* Cards Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-7 lg:gap-8 items-stretch max-w-5xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-7 lg:gap-8 items-stretch max-w-5xl mx-auto">
             {opportunities.map((opp, idx) => {
               const OppIcon = ICON_MAP[opp.icon] || Building2;
               return (
@@ -275,7 +275,7 @@ export default function InvestmentOpportunitiesSection() {
                   direction="up"
                   className="h-full flex flex-col"
                 >
-                  <div className="group relative overflow-hidden rounded-[20px] border border-[#0F2A4A]/10 border-t-2 border-t-[#B8934A] bg-white p-8 sm:p-9 shadow-[0_4px_24px_rgba(15,42,74,0.06)] hover:shadow-[0_12px_36px_rgba(15,42,74,0.12)] hover:-translate-y-1.5 transition-all duration-300 ease-out h-full flex flex-col justify-between">
+                  <div className="group relative overflow-hidden rounded-[20px] border border-[#0F2A4A]/10 border-t-2 border-t-[#B8934A] bg-white p-5 sm:p-8 lg:p-9 shadow-[0_4px_24px_rgba(15,42,74,0.06)] hover:shadow-[0_12px_36px_rgba(15,42,74,0.12)] hover:-translate-y-1.5 transition-all duration-300 ease-out h-full flex flex-col justify-between">
                     {/* Card Content Top */}
                     <div className="space-y-5 flex-1 flex flex-col">
                       {/* Top Header Row */}
@@ -308,7 +308,7 @@ export default function InvestmentOpportunitiesSection() {
                     </div>
 
                     {/* Card Action: Inquire button with gold circle behind arrow, hover lift & nudge */}
-                    <div className="pt-8 mt-auto">
+                    <div className="pt-5 sm:pt-8 mt-auto">
                       <button
                         type="button"
                         onClick={() => handleOpenModal(opp)}

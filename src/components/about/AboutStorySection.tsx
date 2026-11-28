@@ -154,7 +154,7 @@ export default function AboutStorySection() {
     <section
       ref={sectionRef}
       id="story"
-      className="relative overflow-hidden py-28 sm:py-32 lg:py-36 xl:py-40 min-h-[620px] lg:min-h-[680px] bg-[#FBF7F0] bg-[var(--about-tint-cream,#FBF7F0)] border-t border-[#0F2A4A]/10 flex items-center"
+      className="relative overflow-hidden py-8 sm:py-10 lg:py-36 xl:py-40 min-h-0 lg:min-h-[680px] bg-[#FBF7F0] bg-[var(--about-tint-cream,#FBF7F0)] border-t border-[#0F2A4A]/10 flex items-center"
     >
       {/* Desktop Full-Bleed Consultation Photo on Left Screen Edge (55vw) */}
       <div
@@ -194,13 +194,12 @@ export default function AboutStorySection() {
         <BotanicalLeafWatermark opacity={0.10} width={300} height={440} color="#B8934A" />
       </div>
 
-      <div className="relative z-10 mx-auto max-w-6xl w-full px-6 sm:px-8 lg:px-12">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
-          {/* Mobile Consultation Photo (above text, full-width with side and bottom fade) */}
+      <div className="relative z-10 mx-auto max-w-6xl w-full px-4 sm:px-8 lg:px-12">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 lg:gap-16 items-center">
+          {/* Mobile Consultation Photo (above text, full-width rounded container) */}
           <div className="block lg:hidden w-full">
             <div
-              className="story-mobile-blend relative w-full h-[320px] sm:h-[400px] overflow-hidden select-none bg-transparent"
-              style={STORY_MOBILE_MASK_STYLE}
+              className="relative w-full aspect-[4/3] sm:aspect-[16/10] rounded-2xl overflow-hidden select-none bg-transparent shadow-sm"
             >
               <div
                 className={`relative h-full w-full transition-transform duration-[1200ms] ease-out motion-reduce:transition-none motion-reduce:transform-none ${
@@ -251,7 +250,7 @@ export default function AboutStorySection() {
             <MotionReveal delay={90} direction="up" className="mt-4 sm:mt-5">
               <h2 className="font-serif text-3xl sm:text-4xl lg:text-[48px] xl:text-[52px] leading-[1.12] font-bold text-[#0F2A4A] tracking-[-0.01em] whitespace-pre-line">
                 {data.heading}
-                <span className="inline-flex items-center text-[11px] sm:text-xs font-sans font-medium tracking-[0.22em] uppercase text-[#B8934A] ml-4 sm:ml-4.5 px-3 py-0.5 rounded-full border border-[#B8934A]/40 bg-[#FBF7F0]/80 align-middle">
+                <span className="inline-flex items-center text-[11px] sm:text-xs font-sans font-medium tracking-[0.22em] uppercase text-[#B8934A] ml-2 sm:ml-4.5 px-3 py-0.5 rounded-full border border-[#B8934A]/40 bg-[#FBF7F0]/80 align-middle">
                   Since 2026
                 </span>
               </h2>
@@ -283,7 +282,7 @@ export default function AboutStorySection() {
 
             {/* CTA Button: Refined Navy Pill with gold circular icon badge and soft shadow (Delay 360ms) - generous space kept above button */}
             {data.cta_label && data.cta_url && (
-              <MotionReveal delay={360} direction="up" className="pt-7 sm:pt-8">
+              <MotionReveal delay={360} direction="up" className="pt-5 sm:pt-7 lg:pt-8">
                 <Link
                   href={data.cta_url}
                   className="group relative inline-flex items-center justify-center gap-3 rounded-full bg-[#0F2A4A] hover:bg-[#16365c] text-white pl-7 sm:pl-8 pr-2.5 sm:pr-3 py-2.5 sm:py-3 text-xs sm:text-[13px] font-sans font-semibold uppercase tracking-[0.18em] shadow-[0_8px_20px_rgba(15,42,74,0.18)] hover:-translate-y-0.5 active:translate-y-0 transition-all duration-300 cursor-pointer"

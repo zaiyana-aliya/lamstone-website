@@ -184,7 +184,7 @@ export default function CareersJobsSection() {
 
   return (
     <>
-      <section id="careers-notice" className="relative overflow-hidden bg-[#EAEFF5] py-20 sm:py-28 border-t border-[#0F2A4A]/10 scroll-mt-24">
+      <section id="careers-notice" className="relative overflow-hidden bg-[#EAEFF5] py-8 sm:py-10 lg:py-28 border-t border-[#0F2A4A]/10 scroll-mt-24">
         {/* Faint Seamless Medical Pattern Watermark */}
         <div className="absolute inset-0 pointer-events-none opacity-[0.035]" aria-hidden="true">
           <HealthcarePatternOverlay />
@@ -195,7 +195,7 @@ export default function CareersJobsSection() {
           <BotanicalLeafWatermark width={320} height={460} color="#B8934A" />
         </div>
 
-        <div className="relative z-10 mx-auto max-w-5xl w-full px-6 sm:px-8 lg:px-12">
+        <div className="relative z-10 mx-auto max-w-5xl w-full px-4 sm:px-8 lg:px-12">
           {hasActiveJobs ? (
             /* 1. Dynamic Open Roles Listing (switches automatically when jobs are published) */
             <div className="space-y-10">
@@ -303,7 +303,7 @@ export default function CareersJobsSection() {
           ) : (
             /* 2. Fallback: Dynamic "Open Roles Coming Soon" card with culture values */
             <MotionReveal delay={100} direction="up">
-              <div className="relative overflow-hidden rounded-3xl border border-[#0F2A4A]/10 bg-white p-8 sm:p-12 lg:p-16 shadow-[0_12px_36px_-6px_rgba(15,42,74,0.08)] text-center">
+              <div className="relative overflow-hidden rounded-3xl border border-[#0F2A4A]/10 bg-white p-5 sm:p-7 lg:p-16 shadow-[0_12px_36px_-6px_rgba(15,42,74,0.08)] text-center">
                 {/* Thin Gold Top Border */}
                 <div className="absolute top-0 inset-x-0 h-[3px] bg-[#B8934A]" />
 
@@ -347,7 +347,7 @@ export default function CareersJobsSection() {
                 )}
 
                 {/* Culture Pillars Grid */}
-                <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6 text-left">
+                <div className="mt-6 sm:mt-8 lg:mt-12 grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6 text-left">
                   {cultureValues.map((pillar) => {
                     const Icon = AVAILABLE_ICONS[pillar.icon] || Users;
                     return (
@@ -373,7 +373,7 @@ export default function CareersJobsSection() {
                 </div>
 
                 {/* Action Buttons */}
-                <div className="mt-12 flex flex-wrap items-center justify-center gap-4">
+                <div className="mt-6 sm:mt-8 lg:mt-12 flex flex-wrap items-center justify-center gap-4">
                   {cultureIntro.primary_cta_label && (
                     <button
                       type="button"

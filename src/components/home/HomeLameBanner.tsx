@@ -73,7 +73,7 @@ export default function HomeLameBanner() {
 
   return (
     <section
-      className="relative overflow-hidden border-y border-[#88BDD6]/70 py-16 sm:py-20 lg:py-24 min-h-[500px] sm:min-h-[540px] lg:min-h-[580px] flex items-center"
+      className="relative overflow-hidden border-y border-[#88BDD6]/70 py-8 sm:py-10 lg:py-24 min-h-0 lg:min-h-[580px] flex items-center"
       style={{
         background: "linear-gradient(135deg, #B2D8F2 0%, #C9E5F9 35%, #88C4DE 75%, #6BAECF 100%)",
       }}
@@ -116,8 +116,8 @@ export default function HomeLameBanner() {
         />
       </div>
 
-      <div className="mx-auto max-w-7xl w-full px-6 sm:px-8 lg:px-12 relative z-10">
-        <div className="max-w-xl lg:max-w-xl xl:max-w-2xl space-y-7 sm:space-y-8">
+      <div className="mx-auto max-w-7xl w-full px-4 sm:px-8 lg:px-12 relative z-10">
+        <div className="max-w-xl lg:max-w-xl xl:max-w-2xl space-y-4 sm:space-y-6 lg:space-y-8">
           {/* Eyebrow badge with richer red-gold line, sparkle, and bold text */}
           <MotionReveal delay={100} direction="right">
             <div className="flex items-center gap-3">

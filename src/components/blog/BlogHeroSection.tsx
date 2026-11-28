@@ -110,7 +110,7 @@ export default function BlogHeroSection() {
   const badge3Sub = data.extra_data?.badge_3_sub || "Healthcare & Science";
 
   return (
-    <section className="relative w-full overflow-hidden bg-[#F1E2CC] min-h-[560px] lg:min-h-[600px] xl:min-h-[640px] flex items-center">
+    <section className="relative w-full overflow-hidden bg-[#F1E2CC] min-h-0 lg:min-h-[600px] xl:min-h-[640px] flex items-center">
 
       {/* Background Photo with Left Edge Fade into Sand (#F1E2CC) */}
       <div
@@ -142,8 +142,8 @@ export default function BlogHeroSection() {
       />
 
       {/* Foreground Content Container */}
-      <div className="relative z-10 w-full pl-6 sm:pl-8 lg:pl-10 xl:pl-12 pr-6 sm:pr-8 lg:pr-12 py-16 sm:py-20 lg:py-22 xl:py-24">
-        <div className="max-w-md lg:max-w-[480px] xl:max-w-[540px] space-y-6 sm:space-y-7">
+      <div className="relative z-10 w-full px-4 sm:px-8 lg:pl-10 lg:pr-12 xl:pl-12 py-8 sm:py-10 lg:py-22 xl:py-24">
+        <div className="max-w-md lg:max-w-[480px] xl:max-w-[540px] space-y-4 sm:space-y-6 lg:space-y-7">
           {/* Eyebrow Label: Gold with thin lines */}
           {data.eyebrow_label && (
             <MotionReveal delay={80} direction="up">

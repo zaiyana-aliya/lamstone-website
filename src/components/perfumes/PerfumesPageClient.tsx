@@ -37,7 +37,7 @@ export default function PerfumesPageClient() {
   return (
     <div
       data-theme="perfumes"
-      className="relative flex flex-col w-full bg-[#0A1628] text-[#FAF4EB] min-h-screen selection:bg-[#C69A4C]/40 selection:text-white"
+      className="relative flex flex-col w-full bg-[#0A1628] text-[#FAF4EB] min-h-0 lg:min-h-screen selection:bg-[#C69A4C]/40 selection:text-white"
     >
       {/* 1. Animated Top Announcement Ticker (Inspired by MYOP) */}
       <PerfumesTopBanner />

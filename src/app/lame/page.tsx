@@ -21,9 +21,9 @@ export default function LamePage() {
       {/* 2. Signature Collection — 4 Product Cards (Solid Vibrant Red #B31942) */}
       <section
         id="collection"
-        className="relative overflow-hidden bg-[#B31942] py-24 sm:py-28 lg:py-32 border-t border-[#0F2A4A]/10 border-b border-[#0F2A4A]/10 scroll-mt-24"
+        className="relative overflow-hidden bg-[#B31942] py-7 sm:py-8 lg:py-32 border-t border-[#0F2A4A]/10 border-b border-[#0F2A4A]/10 scroll-mt-24"
       >
-        <div className="relative z-10 mx-auto max-w-7xl w-full px-6 sm:px-8 lg:px-12 space-y-12 sm:space-y-14">
+        <div className="relative z-10 mx-auto max-w-7xl w-full px-4 sm:px-8 lg:px-12 space-y-6 sm:space-y-10 lg:space-y-14">
           <MotionReveal direction="up">
             <div className="text-center max-w-3xl mx-auto space-y-3.5">
               <div className="flex items-center justify-center gap-2.5 sm:gap-3">
@@ -53,8 +53,8 @@ export default function LamePage() {
       </section>
 
       {/* 3. Launch Notification Form (Light Blue Tint #EAEFF5 matching About's "Our Story") */}
-      <section className="relative overflow-hidden bg-[#EAEFF5] py-20 sm:py-24 lg:py-28 border-b border-[#0F2A4A]/10">
-        <div className="relative z-10 mx-auto max-w-7xl w-full px-6 sm:px-8 lg:px-12">
+      <section className="relative overflow-hidden bg-[#EAEFF5] py-7 sm:py-8 lg:py-28 border-b border-[#0F2A4A]/10">
+        <div className="relative z-10 mx-auto max-w-7xl w-full px-4 sm:px-8 lg:px-12">
           <LameNotifySection />
         </div>
       </section>

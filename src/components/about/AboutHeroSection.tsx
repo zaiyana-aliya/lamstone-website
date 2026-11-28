@@ -183,7 +183,7 @@ function renderBadgeIcon(iconName?: string) {
     "Straight to your door";
 
   return (
-    <section className="relative w-full overflow-hidden min-h-[calc(100vh-76px)] min-h-[calc(100dvh-76px)] flex items-center bg-[#0D3366]">
+    <section className="relative w-full overflow-hidden min-h-0 lg:min-h-[calc(100vh-76px)] lg:min-h-[calc(100dvh-76px)] flex items-center bg-[#0D3366]">
       {/* Soft Ambient Radial Glow in upper-left area for depth and illumination */}
       <div
         className="pointer-events-none absolute -top-24 -left-20 w-[600px] sm:w-[720px] lg:w-[800px] h-[600px] sm:h-[720px] lg:h-[800px] rounded-full bg-[radial-gradient(circle_at_25%_25%,_rgba(255,255,255,0.06)_0%,_rgba(224,190,115,0.12)_28%,_rgba(13,51,102,0.4)_55%,_transparent_75%)] blur-3xl z-[1] select-none"
@@ -267,8 +267,8 @@ function renderBadgeIcon(iconName?: string) {
       </div>
 
       {/* Foreground Content Container — Balanced Banner Margin with Generous Breathing Room */}
-      <div className="relative z-10 w-full pl-8 sm:pl-12 md:pl-16 lg:pl-20 xl:pl-24 2xl:pl-28 pr-6 sm:pr-8 lg:pr-12 py-16 sm:py-20 lg:py-24 my-auto">
-        <div className="max-w-xl lg:max-w-2xl xl:max-w-[640px] 2xl:max-w-[700px] space-y-8 sm:space-y-9 lg:space-y-10">
+      <div className="relative z-10 w-full px-4 sm:px-12 md:px-16 lg:pl-20 lg:pr-12 xl:pl-24 2xl:pl-28 py-8 sm:py-10 lg:py-24 my-auto">
+        <div className="max-w-xl lg:max-w-2xl xl:max-w-[640px] 2xl:max-w-[700px] space-y-5 sm:space-y-7 lg:space-y-10">
           {/* Main Headline in Crisp White with Center-Bright Gold Gradient Underline */}
           <MotionReveal delay={40} direction="up">
             <div className="relative pt-1 sm:pt-2">
@@ -304,10 +304,10 @@ function renderBadgeIcon(iconName?: string) {
 
           {/* Row of 3 Badges: Gold-Tinted Shadow, Consistent Height & Hover Glow */}
           <MotionReveal delay={200} direction="up">
-            <div className="pt-2 sm:pt-3 flex flex-wrap items-center gap-3 sm:gap-4">
+            <div className="pt-1 sm:pt-2 lg:pt-3 flex flex-wrap items-center gap-2.5 sm:gap-4">
               {/* 1. Badge 1 */}
-              <div className="group flex items-center gap-3 px-5 sm:px-6 py-2.5 sm:py-3 min-h-[56px] sm:min-h-[60px] rounded-full bg-[#EEF4FB] border border-[#C6A15B]/40 text-[#001F3F] shadow-[0_4px_16px_-2px_rgba(198,161,91,0.22),0_2px_6px_rgba(0,18,40,0.18)] hover:shadow-[0_8px_24px_-2px_rgba(224,190,115,0.48),0_4px_12px_rgba(0,18,40,0.22)] hover:border-[#F5DC9C] hover:-translate-y-1 hover:bg-white transition-all duration-300 ease-out cursor-default">
-                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#C6A15B] text-white ring-2 ring-[#DCE7F5] group-hover:scale-110 group-hover:bg-[#B5892E] group-hover:ring-[#ECCB85] transition-all duration-300">
+              <div className="group flex items-center gap-2.5 sm:gap-3 px-4 py-2 sm:px-6 sm:py-3 min-h-0 lg:min-h-[60px] rounded-full bg-[#EEF4FB] border border-[#C6A15B]/40 text-[#001F3F] shadow-[0_4px_16px_-2px_rgba(198,161,91,0.22),0_2px_6px_rgba(0,18,40,0.18)] hover:shadow-[0_8px_24px_-2px_rgba(224,190,115,0.48),0_4px_12px_rgba(0,18,40,0.22)] hover:border-[#F5DC9C] hover:-translate-y-1 hover:bg-white transition-all duration-300 ease-out cursor-default">
+                <div className="flex h-8 w-8 sm:h-9 sm:w-9 shrink-0 items-center justify-center rounded-full bg-[#C6A15B] text-white ring-2 ring-[#DCE7F5] group-hover:scale-110 group-hover:bg-[#B5892E] group-hover:ring-[#ECCB85] transition-all duration-300">
                   {renderBadgeIcon(badge1Icon)}
                 </div>
                 <div className="flex flex-col justify-center leading-tight">
@@ -323,8 +323,8 @@ function renderBadgeIcon(iconName?: string) {
               </div>
 
               {/* 2. Badge 2 */}
-              <div className="group flex items-center gap-3 px-5 sm:px-6 py-2.5 sm:py-3 min-h-[56px] sm:min-h-[60px] rounded-full bg-[#EEF4FB] border border-[#C6A15B]/40 text-[#001F3F] shadow-[0_4px_16px_-2px_rgba(198,161,91,0.22),0_2px_6px_rgba(0,18,40,0.18)] hover:shadow-[0_8px_24px_-2px_rgba(224,190,115,0.48),0_4px_12px_rgba(0,18,40,0.22)] hover:border-[#F5DC9C] hover:-translate-y-1 hover:bg-white transition-all duration-300 ease-out cursor-default">
-                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#C6A15B] text-white ring-2 ring-[#DCE7F5] group-hover:scale-110 group-hover:bg-[#B5892E] group-hover:ring-[#ECCB85] transition-all duration-300">
+              <div className="group flex items-center gap-2.5 sm:gap-3 px-4 py-2 sm:px-6 sm:py-3 min-h-0 lg:min-h-[60px] rounded-full bg-[#EEF4FB] border border-[#C6A15B]/40 text-[#001F3F] shadow-[0_4px_16px_-2px_rgba(198,161,91,0.22),0_2px_6px_rgba(0,18,40,0.18)] hover:shadow-[0_8px_24px_-2px_rgba(224,190,115,0.48),0_4px_12px_rgba(0,18,40,0.22)] hover:border-[#F5DC9C] hover:-translate-y-1 hover:bg-white transition-all duration-300 ease-out cursor-default">
+                <div className="flex h-8 w-8 sm:h-9 sm:w-9 shrink-0 items-center justify-center rounded-full bg-[#C6A15B] text-white ring-2 ring-[#DCE7F5] group-hover:scale-110 group-hover:bg-[#B5892E] group-hover:ring-[#ECCB85] transition-all duration-300">
                   {renderBadgeIcon(badge2Icon)}
                 </div>
                 <div className="flex flex-col justify-center leading-tight">
@@ -340,8 +340,8 @@ function renderBadgeIcon(iconName?: string) {
               </div>
 
               {/* 3. Badge 3 */}
-              <div className="group flex items-center gap-3 px-5 sm:px-6 py-2.5 sm:py-3 min-h-[56px] sm:min-h-[60px] rounded-full bg-[#EEF4FB] border border-[#C6A15B]/40 text-[#001F3F] shadow-[0_4px_16px_-2px_rgba(198,161,91,0.22),0_2px_6px_rgba(0,18,40,0.18)] hover:shadow-[0_8px_24px_-2px_rgba(224,190,115,0.48),0_4px_12px_rgba(0,18,40,0.22)] hover:border-[#F5DC9C] hover:-translate-y-1 hover:bg-white transition-all duration-300 ease-out cursor-default">
-                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#C6A15B] text-white ring-2 ring-[#DCE7F5] group-hover:scale-110 group-hover:bg-[#B5892E] group-hover:ring-[#ECCB85] transition-all duration-300">
+              <div className="group flex items-center gap-2.5 sm:gap-3 px-4 py-2 sm:px-6 sm:py-3 min-h-0 lg:min-h-[60px] rounded-full bg-[#EEF4FB] border border-[#C6A15B]/40 text-[#001F3F] shadow-[0_4px_16px_-2px_rgba(198,161,91,0.22),0_2px_6px_rgba(0,18,40,0.18)] hover:shadow-[0_8px_24px_-2px_rgba(224,190,115,0.48),0_4px_12px_rgba(0,18,40,0.22)] hover:border-[#F5DC9C] hover:-translate-y-1 hover:bg-white transition-all duration-300 ease-out cursor-default">
+                <div className="flex h-8 w-8 sm:h-9 sm:w-9 shrink-0 items-center justify-center rounded-full bg-[#C6A15B] text-white ring-2 ring-[#DCE7F5] group-hover:scale-110 group-hover:bg-[#B5892E] group-hover:ring-[#ECCB85] transition-all duration-300">
                   {renderBadgeIcon(badge3Icon)}
                 </div>
                 <div className="flex flex-col justify-center leading-tight">
@@ -361,10 +361,10 @@ function renderBadgeIcon(iconName?: string) {
           {/* CTA Button: Substantial Padding, Gold Gradient & Deepened Shadow on Hover */}
           {data.cta_label && (
             <MotionReveal delay={280} direction="up">
-              <div className="pt-3 sm:pt-4">
+              <div className="pt-1 sm:pt-3 lg:pt-4">
                 <Link
                   href={data.cta_url || "#story"}
-                  className="group relative inline-flex items-center justify-center gap-3 rounded-full bg-gradient-to-r from-[#C6A15B] via-[#D4B06A] to-[#C6A15B] hover:from-[#B5892E] hover:via-[#C6A15B] hover:to-[#B5892E] text-white border border-[#ECCB85]/70 px-9 py-4 sm:px-10 sm:py-4.5 text-[13px] sm:text-sm font-bold uppercase tracking-[0.18em] font-sans shadow-[0_8px_26px_-4px_rgba(198,161,91,0.5),0_3px_10px_rgba(0,18,40,0.25)] hover:shadow-[0_16px_38px_-4px_rgba(224,190,115,0.7),0_6px_18px_rgba(0,18,40,0.3)] hover:-translate-y-1 active:translate-y-0 transition-all duration-300 ease-out cursor-pointer"
+                  className="group relative inline-flex items-center justify-center gap-3 rounded-full bg-gradient-to-r from-[#C6A15B] via-[#D4B06A] to-[#C6A15B] hover:from-[#B5892E] hover:via-[#C6A15B] hover:to-[#B5892E] text-white border border-[#ECCB85]/70 px-7 py-3 sm:px-10 sm:py-4.5 text-[13px] sm:text-sm font-bold uppercase tracking-[0.18em] font-sans shadow-[0_8px_26px_-4px_rgba(198,161,91,0.5),0_3px_10px_rgba(0,18,40,0.25)] hover:shadow-[0_16px_38px_-4px_rgba(224,190,115,0.7),0_6px_18px_rgba(0,18,40,0.3)] hover:-translate-y-1 active:translate-y-0 transition-all duration-300 ease-out cursor-pointer"
                 >
                   <span>{data.cta_label}</span>
                   <ArrowRight className="h-4 w-4 text-white stroke-[2.5] transition-transform duration-200 ease-out group-hover:translate-x-1.5" />

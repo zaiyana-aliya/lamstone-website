@@ -36,8 +36,8 @@ export default function FullWidthPhotoBand({
   headlineColor = "text-white",
   subheadlineColor = "text-white/90",
   ornamentalDividerWidth = "w-24 sm:w-32",
-  contentPaddingClass = "py-20 sm:py-24 lg:py-28",
-  minHeightClass = "min-h-[360px] sm:min-h-[400px] lg:min-h-[440px]",
+  contentPaddingClass = "py-8 sm:py-10 lg:py-28",
+  minHeightClass = "min-h-0 lg:min-h-[440px]",
   textAlign = "center",
   contentContainerClass,
 }: FullWidthPhotoBandProps) {
@@ -64,7 +64,7 @@ export default function FullWidthPhotoBand({
       <div
         className={
           contentContainerClass ||
-          `relative z-10 mx-auto max-w-5xl w-full px-6 sm:px-8 lg:px-12 ${contentPaddingClass} ${isLeft ? "text-left" : "text-center"}`
+          `relative z-10 mx-auto max-w-5xl w-full px-4 sm:px-8 lg:px-12 ${contentPaddingClass} ${isLeft ? "text-left" : "text-center"}`
         }
       >
         <MotionReveal direction="up">

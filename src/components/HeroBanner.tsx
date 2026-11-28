@@ -23,7 +23,7 @@ export default function HeroBanner({
   imageAlt = "Lamstone HealthCare hero background",
   theme = "green",
   eyebrowTheme,
-  heightClassName = "py-32 sm:py-44",
+  heightClassName = "py-10 sm:py-12 lg:py-44",
 }: HeroBannerProps) {
   const isLame = theme === "lame";
   const isIvory = theme === "ivory";
@@ -89,8 +89,8 @@ export default function HeroBanner({
       )}
 
       {/* Foreground Content with Staggered Motion */}
-      <div className="relative z-10 mx-auto max-w-7xl w-full px-6 sm:px-8 lg:px-12">
-        <div className="max-w-3xl space-y-7">
+      <div className="relative z-10 mx-auto max-w-7xl w-full px-4 sm:px-8 lg:px-12">
+        <div className="max-w-3xl space-y-5 sm:space-y-6 lg:space-y-7">
           {/* Eyebrow */}
           {eyebrow && (
             <MotionReveal delay={100} direction="up">
@@ -122,7 +122,7 @@ export default function HeroBanner({
           {/* Title */}
           <MotionReveal delay={250} direction="up">
             <h1
-              className={`font-serif text-5xl sm:text-6xl lg:text-7xl font-medium tracking-tight leading-[1.08] ${
+              className={`font-serif text-3xl sm:text-5xl lg:text-7xl font-medium tracking-tight leading-[1.08] ${
                 isLame
                   ? "text-lame-charcoal"
                   : isIvory
