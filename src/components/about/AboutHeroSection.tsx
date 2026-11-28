@@ -63,7 +63,7 @@ const DEFAULT_HERO_DATA: AboutHeroData = {
     secondary_description:
       "Lamstone is a diversified group with a strong presence in pharmaceuticals, cosmetics, personal care and investments. We are committed to improving lives through quality, innovation and care.",
     badge1_icon: "ShieldCheck",
-    badge1_title: "Trusted since 2019",
+    badge1_title: "Trusted since 2026",
     badge1_subtitle: "",
     badge2_icon: "Building2",
     badge2_title: "500+ Pharmacies Network",
@@ -71,7 +71,7 @@ const DEFAULT_HERO_DATA: AboutHeroData = {
     badge3_icon: "Truck",
     badge3_title: "Home Delivery",
     badge3_subtitle: "Straight to your door",
-    stat_trusted_year: "2019",
+    stat_trusted_year: "2026",
     stat_pharmacies_count: "500+",
     stat_delivery_title: "Home Delivery",
     stat_delivery_subtitle: "Straight to your door",
@@ -159,7 +159,7 @@ function renderBadgeIcon(iconName?: string) {
     data.extra_data?.badge1_title ||
     (data.extra_data?.stat_trusted_year
       ? `Trusted since ${data.extra_data.stat_trusted_year}`
-      : "Trusted since 2019");
+      : "Trusted since 2026");
   const badge1Subtitle = data.extra_data?.badge1_subtitle || "";
 
   // Badge 2

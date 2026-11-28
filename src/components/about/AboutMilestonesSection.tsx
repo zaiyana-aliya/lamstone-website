@@ -15,7 +15,7 @@ export interface AboutMilestoneRecord {
 
 const DEFAULT_MILESTONES: AboutMilestoneRecord[] = [
   {
-    year: "2019",
+    year: "2026",
     milestone_label: "MILESTONE 01",
     title: "Inception of Lamstone",
     description: "Lamstone's journey began with a vision to deliver affordable healthcare.",

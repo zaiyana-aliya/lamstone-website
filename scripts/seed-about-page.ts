@@ -40,7 +40,7 @@ const DEFAULT_ABOUT_SECTIONS: AboutSectionSeed[] = [
         "Pioneering a holistic approach to wellness by integrating reliable pharmaceutical services with premium cosmetic solutions.",
       secondary_description:
         "Lamstone is a diversified group with a strong presence in pharmaceuticals, cosmetics, personal care and investments. We are committed to improving lives through quality, innovation and care.",
-      stat_trusted_year: "2019",
+      stat_trusted_year: "2026",
       stat_pharmacies_count: "500+",
       stat_delivery_title: "Home Delivery",
       stat_delivery_subtitle: "Straight to your door",
@@ -95,7 +95,7 @@ const DEFAULT_ABOUT_SECTIONS: AboutSectionSeed[] = [
   {
     section_key: "photo_band",
     eyebrow_label: "",
-    heading: "A Growing Healthcare Ecosystem Since 2019",
+    heading: "A Growing Healthcare Ecosystem Since 2026",
     description: "Modern Lamstone Healthcare corporate headquarters and clinical campus",
     image_url: "/images/about/lamstone-healthcare-headquarters.jpg",
     cta_label: null,

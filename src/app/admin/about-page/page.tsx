@@ -638,10 +638,10 @@ export default function AdminAboutPageContentPage() {
                           </label>
                           <input
                             type="text"
-                            value={extraData.badge1_title ?? (extraData.stat_trusted_year ? `Trusted since ${extraData.stat_trusted_year}` : "Trusted since 2019")}
+                            value={extraData.badge1_title ?? (extraData.stat_trusted_year ? `Trusted since ${extraData.stat_trusted_year}` : "Trusted since 2026")}
                             onChange={(e) => updateExtraField("badge1_title", e.target.value)}
                             className="w-full px-2.5 py-1.5 text-xs rounded-lg border border-neutral-200 bg-white"
-                            placeholder="e.g. Trusted since 2019"
+                            placeholder="e.g. Trusted since 2026"
                           />
                         </div>
                         <div>

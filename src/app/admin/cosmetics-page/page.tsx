@@ -38,7 +38,7 @@ const SECTION_CONFIG: Record<
 > = {
   hero: {
     title: "Cosmetics Hero Banner",
-    subtitle: "Section 1 — Editorial product staging visual, headline, narrative paragraphs, CTA, and 3 trust markers (Trusted Since 2019, 9+ Brand Partners, 100% Authentic badge).",
+    subtitle: "Section 1 — Editorial product staging visual, headline, narrative paragraphs, CTA, and 3 trust markers (Trusted Since 2026, 9+ Brand Partners, 100% Authentic badge).",
     icon: Sparkles,
     accentColor: "#b00f23",
     tag: "HERO BANNER",
@@ -553,10 +553,10 @@ Division"
                       </label>
                       <input
                         type="text"
-                        value={extraData.stat_trusted_year ?? "2019"}
+                        value={extraData.stat_trusted_year ?? "2026"}
                         onChange={(e) => updateExtraField("stat_trusted_year", e.target.value)}
                         className="w-full px-3 py-2 text-xs rounded-xl border border-neutral-200 bg-white"
-                        placeholder="e.g. 2019"
+                        placeholder="e.g. 2026"
                       />
                     </div>
                     <div>

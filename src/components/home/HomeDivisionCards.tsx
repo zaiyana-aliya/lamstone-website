@@ -62,7 +62,7 @@ const DEFAULT_CARDS: DivisionCardData[] = [
   },
   {
     title: "Overall",
-    subtitle: "Trust & Innovation Since 2019",
+    subtitle: "Trust & Innovation Since 2026",
     icon: "Award",
     link_url: "/about",
   },

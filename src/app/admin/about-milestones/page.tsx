@@ -430,7 +430,7 @@ export default function AdminAboutMilestonesPage() {
                     value={form.year}
                     onChange={(e) => setForm({ ...form, year: e.target.value })}
                     className="rounded-xl border border-neutral-200 px-3.5 py-2.5 text-xs text-neutral-800 outline-none focus:border-[#0B2A4A]"
-                    placeholder="e.g. 2019, 2024"
+                    placeholder="e.g. 2026, 2024"
                   />
                 </label>
 

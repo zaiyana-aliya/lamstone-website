@@ -40,7 +40,7 @@ const DEFAULT_COSMETICS_SECTIONS: CosmeticsSectionSeed[] = [
         "Pioneering access to world-class beauty, dermatological, and personal care solutions across Kerala.",
       secondary_description:
         "Lamstone Cosmetic Division is dedicated to bringing premium skincare, beauty, and personal care solutions to consumers through a robust and expanding distribution network.",
-      stat_trusted_year: "2019",
+      stat_trusted_year: "2026",
       stat_partners_count: "9+",
       stat_authentic_badge: "100% Authentic",
       stat_authentic_sub: "Dermatologist Approved",

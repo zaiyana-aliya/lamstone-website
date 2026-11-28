@@ -39,7 +39,7 @@ const DEFAULT_HERO_DATA: CosmeticsHeroData = {
       "Pioneering access to world-class beauty, dermatological, and personal care solutions across Kerala.",
     secondary_description:
       "Lamstone Cosmetic Division is dedicated to bringing premium skincare, beauty, and personal care solutions to consumers through a robust and expanding distribution network.",
-    stat_trusted_year: "2019",
+    stat_trusted_year: "2026",
     stat_partners_count: "9+",
     stat_authentic_badge: "100% Authentic",
     stat_authentic_sub: "Dermatologist Approved",
@@ -229,7 +229,7 @@ export default function CosmeticsHeroSection() {
           <MotionReveal delay={420} direction="up" className="w-full lg:w-max max-w-[800px] pt-1.5 sm:pt-2">
             <div className="w-full rounded-[24px] sm:rounded-full bg-white border border-[rgba(184,147,74,0.35)] shadow-[0_1px_2px_rgba(0,0,0,0.04),0_16px_36px_-14px_rgba(16,24,64,0.22)] px-5 sm:px-4 md:px-5 lg:px-7 py-4 sm:py-3.5 md:py-4 lg:py-5 select-none">
               <div className="flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-2.5 md:gap-3.5 lg:gap-6">
-                {/* Badge 1: Trusted since 2019 */}
+                {/* Badge 1: Trusted since 2026 */}
                 <div className="group/badge flex items-center gap-3 sm:gap-2 md:gap-2.5 lg:gap-3.5 shrink-0">
                   <div className="flex h-11 w-11 sm:h-9.5 sm:w-9.5 md:h-10.5 md:w-10.5 lg:h-[52px] lg:w-[52px] shrink-0 items-center justify-center rounded-full bg-[#0F2A4A] ring-2 ring-[#B8934A] ring-offset-[3px] ring-offset-white shadow-[0_2px_8px_rgba(15,42,74,0.18)] text-[#B8934A] transition-all duration-300 ease-out motion-reduce:transition-none motion-reduce:transform-none group-hover/badge:-translate-y-0.5 group-hover/badge:ring-[#C9A24B] group-hover/badge:shadow-[0_4px_14px_rgba(184,147,74,0.35)]">
                     <ShieldCheck className="h-5 w-5 sm:h-4.5 sm:w-4.5 md:h-5 md:w-5 lg:h-6 lg:w-6 stroke-[2]" />
@@ -239,7 +239,7 @@ export default function CosmeticsHeroSection() {
                       {renderBadgeTitle(
                         data.extra_data?.stat_trusted_year
                           ? `Trusted since ${data.extra_data.stat_trusted_year}`
-                          : "Trusted since 2019"
+                          : "Trusted since 2026"
                       )}
                     </span>
                     <span className="font-sans text-[11px] sm:text-[9.5px] md:text-[10px] lg:text-[12px] text-[#0F2A4A]/70 font-normal tracking-[0.03em] sm:tracking-normal lg:tracking-[0.03em] mt-0.5 whitespace-nowrap">

@@ -247,12 +247,12 @@ export default function AboutStorySection() {
               </div>
             </MotionReveal>
 
-            {/* Heading in Dark Navy Serif with "Since 2019" Detail (Delay 90ms) */}
+            {/* Heading in Dark Navy Serif with "Since 2026" Detail (Delay 90ms) */}
             <MotionReveal delay={90} direction="up" className="mt-4 sm:mt-5">
               <h2 className="font-serif text-3xl sm:text-4xl lg:text-[48px] xl:text-[52px] leading-[1.12] font-bold text-[#0F2A4A] tracking-[-0.01em] whitespace-pre-line">
                 {data.heading}
                 <span className="inline-flex items-center text-[11px] sm:text-xs font-sans font-medium tracking-[0.22em] uppercase text-[#B8934A] ml-4 sm:ml-4.5 px-3 py-0.5 rounded-full border border-[#B8934A]/40 bg-[#FBF7F0]/80 align-middle">
-                  Since 2019
+                  Since 2026
                 </span>
               </h2>
             </MotionReveal>

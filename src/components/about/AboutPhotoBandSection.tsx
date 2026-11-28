@@ -17,7 +17,7 @@ export interface AboutPhotoBandData {
 
 const DEFAULT_PHOTO_BAND_DATA: AboutPhotoBandData = {
   eyebrow_label: "",
-  heading: "A Growing Healthcare Ecosystem Since 2019",
+  heading: "A Growing Healthcare Ecosystem Since 2026",
   description: "Modern Lamstone Healthcare corporate headquarters and clinical campus",
   image_url: "/images/about/lamstone-healthcare-headquarters.jpg",
   extra_data: {
